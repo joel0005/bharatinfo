@@ -1,0 +1,988 @@
+{
+  "date": "2026-11-30",
+  "date_nice": "November 30, 2026",
+  "categories": [
+    {
+      "id": "ai",
+      "label": "World AI",
+      "emoji": "🤖",
+      "subs": [
+        {
+          "id": "ai_company",
+          "label": "Company News",
+          "emoji": "🏢",
+          "articles": [
+            {
+              "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+              "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
+              "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 22:44:32 +0000"
+            },
+            {
+              "title": "Google search alternative Kagi launches Gmail rival",
+              "description": "The pitch is an unusual combination of privacy promises and AI features.",
+              "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-1152x648.jpg",
+              "publishedAt": "Wed, 25 Nov 2026 20:57:09 +0000"
+            },
+            {
+              "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+              "description": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
+              "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-1152x648.jpeg",
+              "publishedAt": "Wed, 25 Nov 2026 18:22:38 +0000"
+            }
+          ]
+        },
+        {
+          "id": "ai_tools",
+          "label": "Tools & Platforms",
+          "emoji": "🛠️",
+          "articles": [
+            {
+              "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+              "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+              "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 20:03:27 +0000"
+            },
+            {
+              "title": "Backblaze explains why it's sharing customer information with advertisers",
+              "description": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
+              "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg",
+              "publishedAt": "Wed, 25 Nov 2026 18:38:29 +0000"
+            },
+            {
+              "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+              "description": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to develo",
+              "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 15:41:43 +0000"
+            },
+            {
+              "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
+              "description": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
+              "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+              "source": "wired.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 11:30:00 +0000"
+            }
+          ]
+        },
+        {
+          "id": "ai_models",
+          "label": "Models",
+          "emoji": "🧠",
+          "articles": [
+            {
+              "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+              "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
+              "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 19:54:57 +0000"
+            },
+            {
+              "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
+              "description": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
+              "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 18:11:46 +0000"
+            },
+            {
+              "title": "The Download: AI swamping open records, and firefighting for permafrost",
+              "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is straining America’s open records systems AI has intensified inve",
+              "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+              "source": "technologyreview.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 13:10:00 +0000"
+            },
+            {
+              "title": "AI is straining America’s open records systems",
+              "description": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During mor",
+              "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+              "source": "technologyreview.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000"
+            }
+          ]
+        },
+        {
+          "id": "ai_research",
+          "label": "Research",
+          "emoji": "🔬",
+          "articles": [
+            {
+              "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+              "description": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
+              "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/hera_arrival1-1020x648.jpg",
+              "publishedAt": "Wed, 25 Nov 2026 22:36:45 +0000"
+            },
+            {
+              "title": "How data centers are driving a US natural-gas boom",
+              "description": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s te",
+              "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+              "source": "technologyreview.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 17:00:00 +0000"
+            },
+            {
+              "title": "AI may soon change what it means to be a theoretical physicist",
+              "description": "Frontier AI is already solving problems that once took top physicists a full day.",
+              "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg",
+              "publishedAt": "Wed, 25 Nov 2026 12:00:28 +0000"
+            },
+            {
+              "title": "Netflix CEO admits app may bury stuff you want to watch under stuff you don’t",
+              "description": "CEO Ted Sarandos discusses gaps in making hit shows that streamers can find.",
+              "url": "https://arstechnica.com/gadgets/2026/11/netflix-ceo-admits-app-may-bury-stuff-you-want-to-watch-under-stuff-you-dont/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/squid1-1152x648.jpg",
+              "publishedAt": "Wed, 18 Nov 2026 21:29:24 +0000"
+            },
+            {
+              "title": "Startup Makes Headway Toward Formalizing All of Math With AI",
+              "description": "As Axiom Math’s AI swarm was putting the final touches on the automatic verification of a 15,000-page proof of the classification of finite simple groups (CFSG), colloquially referred to as the “enormous theorem,” on Sun",
+              "url": "https://spectrum.ieee.org/enormous-theorem-ai",
+              "source": "spectrum.ieee.org",
+              "image": "https://spectrum.ieee.org/media-library/a-dot-with-thousands-of-plotted-points-radiating-from-its-center.jpg?id=68692858&width=980",
+              "publishedAt": "Wed, 18 Nov 2026 13:00:03 +0000"
+            },
+            {
+              "title": "Will AI Coding Eat Video Game Engines?",
+              "description": "When Travis McGeathy’s studio, Seeker Entertainment, ran out of funding in September, its game KinForge went down with it. KinForge was an online game built in Unreal Engine 5.7 and designed to run on servers hosted by A",
+              "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+              "source": "spectrum.ieee.org",
+              "image": "https://spectrum.ieee.org/media-library/a-game-development-software-being-used-to-generate-and-refine-images-videos-and-3d-models-of-an-1800s-saloon-setting-for-a-vi.jpg?id=68705132&width=980",
+              "publishedAt": "Wed, 18 Nov 2026 12:00:03 +0000"
+            },
+            {
+              "title": "When Does It Actually Make Sense to Put AI Into Products?",
+              "description": "Over the past few years, the tech industry has rushed to plug a new microchip into every device on the assumption that if you can add AI, you should. Smart-vision toothbrushes, mood-reading household robots, and a host o",
+              "url": "https://spectrum.ieee.org/human-centered-ai-product-design",
+              "source": "spectrum.ieee.org",
+              "image": "https://spectrum.ieee.org/media-library/photo-collage-of-a-woman-speaking-on-stage-with-electric-toothbrushes-and-refrigerators-layered-in-the-background.jpg?id=68653834&width=980",
+              "publishedAt": "Wed, 11 Nov 2026 14:00:02 +0000"
+            },
+            {
+              "title": "NSF’s X-Labs Program Draws Support From Charities and Investors",
+              "description": "When the U.S. National Science Foundation began its X-Labs program in May, the agency said the higher-risk, higher-funded awards would create new kinds of partnerships that would confront urgent scientific and technologi",
+              "url": "https://spectrum.ieee.org/national-science-foundation-x-labs",
+              "source": "spectrum.ieee.org",
+              "image": "https://spectrum.ieee.org/media-library/three-men-conversing-in-front-of-a-construction-sign-on-a-dirt-lot.jpg?id=68653956&width=980",
+              "publishedAt": "Wed, 11 Nov 2026 13:00:03 +0000"
+            }
+          ]
+        },
+        {
+          "id": "ai_policy",
+          "label": "Policy & Ethics",
+          "emoji": "⚖️",
+          "articles": [
+            {
+              "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+              "description": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+              "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 19:44:24 +0000"
+            },
+            {
+              "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+              "description": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
+              "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 17:35:58 +0000"
+            },
+            {
+              "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
+              "description": "Donald Trump’s dealings with Intel reveal yet another government-led pressure campaign involving a private company, court documents show.",
+              "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
+              "source": "wired.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000"
+            },
+            {
+              "title": "Hackers exploited iOS and Android flaws to infect phones",
+              "description": "Researchers say group may have been Kremlin-sponsored in search of diplomatic targets.",
+              "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/05/malware-1000x648.jpg",
+              "publishedAt": "Wed, 04 Nov 2026 22:26:49 +0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate",
+      "label": "Corporate Business",
+      "emoji": "💼",
+      "subs": [
+        {
+          "id": "corp_india",
+          "label": "India Business",
+          "emoji": "🇮🇳",
+          "articles": [
+            {
+              "title": "Why tiny cars are taking off across Europe",
+              "description": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 00:34:05 GMT"
+            },
+            {
+              "title": "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
+              "description": "India's trade is changing due to West Asia conflict. Oman is now a major import partner, especially for energy. Russia and the US are also key import sources. Singapore has become India's third-largest export destination",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/from-oman-to-tanzania-how-the-iran-war-is-redrawing-indias-trade-map/articleshow/131762760.cms",
+              "source": "economictimes.indiatimes.com",
+              "image": "",
+              "publishedAt": "Tue, 16 Jun 2026 12:51:54 +0530"
+            },
+            {
+              "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+              "description": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+              "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 19:55:58 GMT"
+            },
+            {
+              "title": "Guitar wars - the transatlantic battle over the Stratocaster",
+              "description": "US company Fender is in dispute with a German firm that makes generic versions of its key model.",
+              "url": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 00:01:37 GMT"
+            },
+            {
+              "title": "Apple faces Indian engineer’s bias lawsuit",
+              "description": "Anita Nariani Schulze is part of the Sindhi minority. Her complaint alleges that her senior and direct managers, both male, consistently excluded her from meetings while inviting her male counterparts, criticised her, mi",
+              "url": "https://economictimes.indiatimes.com/tech/technology/apple-faces-indian-engineers-bias-lawsuit/articleshow/81694292.cms",
+              "source": "economictimes.indiatimes.com",
+              "image": "",
+              "publishedAt": "Thu, 25 Mar 2021 23:14:01 +0530"
+            }
+          ]
+        },
+        {
+          "id": "corp_global",
+          "label": "Global Business",
+          "emoji": "🌍",
+          "articles": [
+            {
+              "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
+              "description": "The product, the first one beyond event contracts, was introduced in May.",
+              "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Tue, 24 Nov 2026 23:03:24 GMT"
+            },
+            {
+              "title": "Nvidia has lost $2 trillion in value. Here's what options traders expect from earnings",
+              "description": "Nvidia options are pricing in a bigger move than usual.",
+              "url": "https://www.cnbc.com/2026/11/17/nvidia-has-lost-2-trillion-in-value-heres-what-options-traders-expect-from-earnings.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Tue, 17 Nov 2026 13:16:43 GMT"
+            },
+            {
+              "title": "Semiconductor chips are the new oil. Here's why",
+              "description": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+              "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 17:52:15 GMT"
+            }
+          ]
+        },
+        {
+          "id": "corp_startup",
+          "label": "Startups & Funding",
+          "emoji": "🚀",
+          "articles": [
+            {
+              "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+              "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+              "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 21:54:57 +0000"
+            },
+            {
+              "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+              "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+              "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 21:29:31 +0000"
+            },
+            {
+              "title": "Is the newsletter business slowing down?",
+              "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+              "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 20:20:12 +0000"
+            },
+            {
+              "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+              "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+              "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 19:46:59 +0000"
+            },
+            {
+              "title": "Trump-backed crypto token takes another dive",
+              "description": "The WLFI token has fallen more than 90% from its all-time high.",
+              "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 18:38:49 +0000"
+            },
+            {
+              "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+              "description": "At over $300, the QuietOn are a pricey purchase.",
+              "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 18:00:00 +0000"
+            },
+            {
+              "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+              "description": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+              "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 17:35:00 +0000"
+            },
+            {
+              "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+              "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+              "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 17:06:00 +0000"
+            },
+            {
+              "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 15:36:00 +0000"
+            },
+            {
+              "title": "The best gadgets to gift the readers in your life this holiday season",
+              "description": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+              "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 15:04:15 +0000"
+            }
+          ]
+        },
+        {
+          "id": "corp_market",
+          "label": "Markets & Economy",
+          "emoji": "📈",
+          "articles": [
+            {
+              "title": "Flipkart records highest-ever single day sale, grosses $200mn",
+              "description": "This is the biggest ever single day sale for Bangalore-based Flipkart, since the time the company started in 2007.",
+              "url": "http://www.moneycontrol.com/news/business/flipkart-records-highest-ever-single-day-sale-grosses-36200mn_7577901.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 14:59:14 +0530"
+            },
+            {
+              "title": "Up over 200% in 1 year, what's buzzing with Borosil Glass?",
+              "description": "Shares of Borosil Glass Works have increased threefold over the past one year as the company has posted strong revenue and EBIDTA growth over the past few quarters.",
+              "url": "http://www.moneycontrol.com/news/buzzing-stocks/up-over-2001-year-whats-buzzingborosil-glass_7576821.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 12:28:33 +0530"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "label": "Indian Politics",
+      "emoji": "🏛️",
+      "subs": [
+        {
+          "id": "pol_central",
+          "label": "Central Govt",
+          "emoji": "🏟️",
+          "articles": [
+            {
+              "title": "Special Parliamentary session on Delimitation LIVE:  Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+              "description": "Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill",
+              "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+              "source": "thehindu.com",
+              "image": "",
+              "publishedAt": "Mon, 30 Nov 2026 09:52:11 +0530"
+            },
+            {
+              "title": "Uttar Pradesh’s imploding household budgets are a crisis in the making",
+              "description": "Food, groceries, and housing costs take ever larger chunks out of the State budget, but the “real non-negotiable” is education, Lucknow residents say; daily wage workers and salaried employees alike are feeling the pinch",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradeshs-imploding-household-budgets-are-a-crisis-in-the-making/article71757693.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/933s18/article71758724.ece/alternates/LANDSCAPE_1200/20261106411L.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:45:18 +0530"
+            },
+            {
+              "title": "Delimitation in India’s strategic periphery: a national security blind spot",
+              "description": "The old Jammu-Poonch constituency was never the preserve of a single political formation",
+              "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/80xve1/article71754304.ece/alternates/LANDSCAPE_1200/IMG_Weather__Snowfall_in_2_1_34DMMM4L.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:35:03 +0530"
+            },
+            {
+              "title": "Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill",
+              "description": "Government sources say they have an assurance of at least 371 votes in favour of the bill and are confident of its passage",
+              "url": "https://www.thehindu.com/news/national/top-union-ministers-bjp-mps-from-lok-sabha-rajya-sabha-meet-pm-modi/article71757704.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/agg9n3/article71757935.ece/alternates/LANDSCAPE_1200/HYSrEOQboAEViRe.jpeg",
+              "publishedAt": "Mon, 30 Nov 2026 09:31:02 +0530"
+            },
+            {
+              "title": "Bengaluru Police inspect 1,154 spas and massage parlours; 91 notices issued, 11 violations detected",
+              "description": "The special verification drive was conducted following the directions of Home Minister Priyank Kharge to ensure that spa and massage therapy establishments operate in a safe and legally compliant environment",
+              "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-inspect-1154-spas-and-massage-parlours-91-notices-issued-11-violations-detected/article71757160.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/x9balp/article71759677.ece/alternates/LANDSCAPE_1200/Foot7.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:28:57 +0530"
+            }
+          ]
+        },
+        {
+          "id": "pol_state",
+          "label": "State Politics",
+          "emoji": "🗺️",
+          "articles": [
+            {
+              "title": "APPSC Group 1 notification 2026 out: 163 posts, apply from October 6 to 27; 729 other vacancies notified too",
+              "description": "Applications for Group-I open October 6 to 27; statistical and tribal welfare posts October 13 to November 2; Legislature, Endowments, probation and industrial promotion posts October 16 to November 5",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/appsc-group-1-notification-2026-out-163-posts-apply-from-october-6-to-27-729-other-vacancies-notified-too/article71466673.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/qzl197/article71357011.ece/alternates/LANDSCAPE_1200/vjkvg-group_2.JPG",
+              "publishedAt": "Wed, 16 Sep 2026 16:31:53 +0530"
+            },
+            {
+              "title": "Cyclone Murasu: All 70 gates of Prakasam Barrage opened; 71,000 cusecs released into Krishna",
+              "description": "The inflows come largely from the Keesara, Munneru and Budameru streams after heavy rain in NTR district",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/cyclone-murasu-all-70-gates-of-prakasam-barrage-opened-71000-cusecs-released-into-krishna/article71663867.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/fh2od0/article69976171.ece/alternates/LANDSCAPE_1200/DSC_0270.JPG",
+              "publishedAt": "Wed, 04 Nov 2026 20:04:37 +0530"
+            },
+            {
+              "title": "Cyclone Akvan to make landfall between Nellore and Tuni in Andhra as very severe storm on November 20",
+              "description": "Andhra fishermen, still awaiting compensation for Cyclone Arnab’s losses, are told to stay ashore till November 20",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/cyclone-akvan-to-cross-andhra-coast-between-nellore-and-tuni-by-november-20-noon-says-imd/article71706785.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/4dag1z/article71707041.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-16%20at%2012.15.06%20PM.jpeg",
+              "publishedAt": "Tue, 17 Nov 2026 18:04:28 +0530"
+            },
+            {
+              "title": "Cyclone Akvan: 540 km of Andhra and Yanam coast braces for November 20 landfall",
+              "description": "Cyclone Akvan is likely to intensify into a very severe cyclonic storm by the evening of November 19 before crossing the Andhra Pradesh coast, the IMD says",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/cyclone-akvan-540-km-of-andhra-and-yanam-coast-braces-for-november-20-landfall/article71710410.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/fxfxmi/article71710738.ece/alternates/LANDSCAPE_1200/Path.jpeg",
+              "publishedAt": "Tue, 17 Nov 2026 17:46:07 +0530"
+            },
+            {
+              "title": "Gas leak at ONGC well in Andhra’s Konaseema; residents within 1 km alerted, road closed",
+              "description": "There is no blowout or fire so far, officials say; experts are on their way to plug the leak",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/gas-leak-at-ongc-well-in-andhras-konaseema-residents-within-1-km-alerted-road-closed/article71710340.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/bept4v/article71710582.ece/alternates/LANDSCAPE_1200/Spray.jpeg",
+              "publishedAt": "Tue, 17 Nov 2026 12:25:53 +0530"
+            },
+            {
+              "title": "Protected on paper: how private schoolteachers fall through the cracks in three Southern States",
+              "description": "Salaries for teachers in mid-tier private schools often range between ₹8,000 and ₹15,000 a month, rarely crossing ₹25,000",
+              "url": "https://www.thehindu.com/education/protected-on-paper-how-private-schoolteachers-fall-through-the-cracks-in-three-southern-states/article71473761.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/bixfxp/article71474134.ece/alternates/LANDSCAPE_1200/iStock-1344985960.jpg",
+              "publishedAt": "Thu, 17 Sep 2026 00:52:37 +0530"
+            },
+            {
+              "title": "Hope flows anew with revival of Andhra’s Veligonda project",
+              "description": "Conceived as a long-term response to the nearly four-decade fight of the people against chronic drought, depleted water resources, and fluoride contamination in parts of the region, the project aims to create a large irr",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/hope-flows-anew-with-revival-of-andhras-veligonda-project/article71479450.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/uy5isz/article71481936.ece/alternates/LANDSCAPE_1200/10215_18_9_2026_15_12_50_1_DSC_5155.JPG",
+              "publishedAt": "Sun, 20 Sep 2026 11:58:20 +0530"
+            },
+            {
+              "title": "What stopped Andhra Pradesh’s 34% BC quota in local bodies? | Explained",
+              "description": "The courts have held that Andhra Pradesh’s 34% BC quota in local bodies breaches the 50% ceiling without the empirical data the law requires",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/what-stopped-andhra-pradeshs-34-bc-quota-in-local-bodies-explained/article71589073.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/pex9pe/article71589108.ece/alternates/LANDSCAPE_1200/HC.jpeg",
+              "publishedAt": "Sun, 18 Oct 2026 02:37:43 +0530"
+            },
+            {
+              "title": "How a network of volunteers from Tamil Nadu are enabling underserved communities to access healthcare services with ease and dignity",
+              "description": "Co-founded by Coimbatore-based Aravindan R. and Abirami D., DoctorNet India bridges the information and empathy gaps in healthcare",
+              "url": "https://www.thehindu.com/news/cities/chennai/how-a-network-of-volunteers-from-tamil-nadu-are-enabling-underserved-communities-to-access-healthcare-services-with-ease-and-dignity/article71650348.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/rqtrdb/article71650387.ece/alternates/LANDSCAPE_1200/01dc_Doctornet.jpg",
+              "publishedAt": "Sat, 31 Oct 2026 21:43:03 +0530"
+            },
+            {
+              "title": "Delimitation Bill LIVE Updates: 'Empowered Nari Shakti': PM Modi Pushes For Women's Reservation",
+              "description": "Delimitation Bill LIVE Updates: The Constitution Amendment Bill and the related delimitation legislation were approved by the Union Cabinet on Friday, clearing the way for their introduction during the special session.",
+              "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2024-06/78c91mcc_lok-sabha-generic-ians_625x300_06_June_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Mon, 30 Nov 2026 09:16:04 +0530"
+            }
+          ]
+        },
+        {
+          "id": "pol_policy",
+          "label": "Policy & Law",
+          "emoji": "📜",
+          "articles": [
+            {
+              "title": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+              "description": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/dlsrng/article71759723.ece/alternates/LANDSCAPE_1200/20261127423L.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:50:59 +0530"
+            },
+            {
+              "title": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
+              "description": "Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi, and others arrived at DMK leader M.K. Stalin’s residence in Chennai on November 29 to seek support against the Delimitation Bill",
+              "url": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/x4rjvx/article71757913.ece/alternates/LANDSCAPE_1200/20261129411L.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:35:38 +0530"
+            },
+            {
+              "title": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
+              "description": "\"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam",
+              "url": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/clxyvu/article71758713.ece/alternates/LANDSCAPE_1200/_DSC7275.JPG",
+              "publishedAt": "Mon, 30 Nov 2026 09:32:19 +0530"
+            },
+            {
+              "title": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured",
+              "description": "Delimitation exercise may weaken the political influence of Maharashtra and southern States while increasing the numerical dominance of northern States in Parliament, it says",
+              "url": "https://www.thehindu.com/news/cities/mumbai/29-activists-held-over-attempt-to-protest-against-delimitation-bill-in-dadar-marathi-abhyas-kendra-chief-injured/article71758525.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/esz7ve/article71758668.ece/alternates/LANDSCAPE_1200/20261129358L.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:30:18 +0530"
+            },
+            {
+              "title": "Surging prices, stagnant wages hit household budget",
+              "description": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social unr",
+              "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/59fpv6/article71755690.ece/alternates/LANDSCAPE_1200/IMG_PO15_inflation_2_1_LBFJ5RU0.jpg",
+              "publishedAt": "Mon, 30 Nov 2026 09:26:32 +0530"
+            }
+          ]
+        },
+        {
+          "id": "pol_election",
+          "label": "Elections",
+          "emoji": "🗳️",
+          "articles": [
+            {
+              "title": "SP instructs police staff to remain vigilant against malpractices during Guntur urban local body elections",
+              "description": "Addressing the officials, Vakul Jindal directs them to ensure that political activities do not take place within the prescribed limits around polling stations",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/sp-instructs-police-staff-to-remain-vigilant-against-malpractices-during-guntur-urban-local-body-elections/article71743237.ece",
+              "source": "thehindu.com",
+              "image": "",
+              "publishedAt": "Wed, 25 Nov 2026 22:17:57 +0530"
+            },
+            {
+              "title": "Behind Ramdev-Dhirendra Shastri exchange, a jockeying for relevance in poll-bound U.P.",
+              "description": "Even before the political backlash over his comparison of Lord Ram and Lord Krishna could die down, Bageshwar Dham chief Dhirendra Krishna Shastri faced thinly veiled criticism from yoga guru Baba Ramdev",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/behind-ramdev-dhirendra-shastri-exchange-a-jockeying-for-relevance-in-poll-bound-up/article71741070.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/uttar-pradesh/uaufe/article71741078.ece/alternates/LANDSCAPE_1200/Ramdev-Shastri.jpg",
+              "publishedAt": "Wed, 25 Nov 2026 10:40:04 +0530"
+            },
+            {
+              "title": "Uttar Pradesh Assembly elections: SP offers Congress 26 seats in U.P. polls, talks continue",
+              "description": "The SP initially proposed setting aside 26 seats for Congress, which was rejected by the party, as per sources",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-samajwadi-party-congress-alliance/article71737686.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/5nwfdz/article71737720.ece/alternates/LANDSCAPE_1200/PTI11_01_2026_000476B.jpg",
+              "publishedAt": "Tue, 24 Nov 2026 21:29:27 +0530"
+            },
+            {
+              "title": "CJP won't stand with any political party in upcoming U.P. elections, says Abhijeet Dipke",
+              "description": "Abhijeet Dipke expressed hope that elections will be youth-centric and not tied to caste and religion",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/cjp-wont-stand-with-any-political-party-in-upcoming-up-elections-says-abhijeet-dipke/article71738185.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/z565qf/article71738193.ece/alternates/LANDSCAPE_1200/20261107360L.jpg",
+              "publishedAt": "Tue, 24 Nov 2026 21:11:16 +0530"
+            },
+            {
+              "title": "Aam Aadmi Party and Congress attack SAD-BJP alliance, call it a political arrangement",
+              "description": "Former State Congress chief Amarinder Singh Raja Warring accuses SAD president Sukhbir Singh Badal, and his wife, former Union Minister Harsimrat Kaur Badal, of misleading people by publicly distancing themselves from th",
+              "url": "https://www.thehindu.com/news/national/punjab/directionless-alliance-punjab-congress-chief-slams-bjp-sad-pact-for-state-polls/article71737836.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/l3exgl/article71737854.ece/alternates/LANDSCAPE_1200/PTI11_21_2026_000269B.jpg",
+              "publishedAt": "Tue, 24 Nov 2026 20:19:34 +0530"
+            },
+            {
+              "title": "Kartarpur Corridor will be reopened as soon as national security concerns are resolved, says Amit Shah",
+              "description": "‘It was solely due to the carelessness of the Congress that such a sacred, major site is not a part of India today,’ Amit Shah said",
+              "url": "https://www.thehindu.com/news/national/kartarpur-corridor-will-be-reopened-as-soon-as-national-security-concerns-are-resolved-says-amit-shah/article71737824.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/40auk4/article71737827.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-24%20at%2013.42.27.jpeg",
+              "publishedAt": "Tue, 24 Nov 2026 16:27:30 +0530"
+            },
+            {
+              "title": "ECI directs states to correct erroneous entries in SIR rolls through Form 8 during ongoing Special Summary Revision",
+              "description": "The ECI move follows complaints of incorrect entries in several cases in the final published SIR lists",
+              "url": "https://www.thehindu.com/news/national/eci-directs-states-to-correct-erroneous-entries-in-sir-rolls-through-form-8-during-ongoing-special-summary-revision/article71743520.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/ue45eb/article71744011.ece/alternates/LANDSCAPE_1200/Election-CommisG04GPGEJK.4.jpg.jpg",
+              "publishedAt": "Thu, 26 Nov 2026 06:29:58 +0530"
+            },
+            {
+              "title": "Congress forms Election Committee, Political Affairs Committee in Uttar Pradesh",
+              "description": "Political analysts point out that the formation of two panels signals the grand-old-party is in full election mood",
+              "url": "https://www.thehindu.com/elections/uttar-pradesh-assembly/congress-sets-up-two-election-related-panels-in-uttar-pradesh/article71756949.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/p3fv52/article71756957.ece/alternates/LANDSCAPE_1200/PTI11_23_2026_000132B.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 18:33:19 +0530"
+            },
+            {
+              "title": "The SIR exercise is also a technology failure",
+              "description": "When code changes but the user manuals have not yet been updated, the software becomes the rulebook",
+              "url": "https://www.thehindu.com/opinion/lead/the-sir-exercise-is-also-a-technology-failure/article71695196.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/o79e1n/article71695401.ece/alternates/LANDSCAPE_1200/TH03-Sreeparna-GCRGOJ4QL.4.jpg.jpg",
+              "publishedAt": "Sun, 22 Nov 2026 16:48:05 +0530"
+            },
+            {
+              "title": "Krishna Collector suspends nine officials over poll duty absences",
+              "description": "Inspecting various various election material distribution centres, D.K. Balaji warns that details of personnel absent from poll duties at other distribution centres was also being collected separately",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/krishna-collector-suspends-nine-officials-over-poll-duty-absences/article71754560.ece",
+              "source": "thehindu.com",
+              "image": "",
+              "publishedAt": "Sat, 28 Nov 2026 21:43:42 +0530"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instock",
+      "label": "Indian Stocks",
+      "emoji": "📊",
+      "subs": [
+        {
+          "id": "ins_movers",
+          "label": "Top Movers",
+          "emoji": "📈",
+          "articles": [
+            {
+              "title": "Subramanian Swamy seeks ban on import of cement from Pakistan",
+              "description": "\"Allowing imports of cement from Pakistan, therefore, carried with it the additional risk in that it provides an effective cover for smuggling of contraband goods and harmful weapons and ammunition concealed in cement b",
+              "url": "http://www.moneycontrol.com/news/current-affairs/subramanian-swamy-seeks-banimportcementpakistan_7578201.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 14:50:10 +0530"
+            },
+            {
+              "title": "Why you should not be always chasing returns",
+              "description": "Most people focus on returns and chase products that offer the best returns at any point.",
+              "url": "http://www.moneycontrol.com/news/investing/why-you-should-not-be-always-chasing-returns_7576681.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 12:27:10 +0530"
+            }
+          ]
+        },
+        {
+          "id": "ins_ipo",
+          "label": "IPO News",
+          "emoji": "🆕",
+          "articles": [
+            {
+              "title": "As India’s workplace expectations evolve, are HR Leaders getting the recognition they deserve?",
+              "description": "India's workplace dynamics are shifting as employee expectations grow, with job exits at 18% and a 9.1% expected pay raise. Key issues include work-life balance and equal opportunities. The ET HR Excellence Awards 2027 w",
+              "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/as-indias-workplace-expectations-evolve-are-hr-leaders-getting-the-recognition-they-deserve/articleshow/136158225.cms",
+              "source": "economictimes.indiatimes.com",
+              "image": "https://img.etimg.com/photo/msid-136158225,imgsize-79160.cms",
+              "publishedAt": "Wed, 25 Nov 2026 16:18:12 +0530"
+            },
+            {
+              "title": "Jhunjhunwala-partnered fund buys stake in TFCI: What's buzzing?",
+              "description": "In an interview with CNBC-TV18, Satpal Arora, MD of Tourism Finance Corporation of India (TFCI), talked about the state of business and the outlook ahead.",
+              "url": "http://www.moneycontrol.com/news/business/jhunjhunwala-partnered-fund-buys-staketfci-whats-buzzing_7576501.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 12:02:15 +0530"
+            }
+          ]
+        },
+        {
+          "id": "ins_sectors",
+          "label": "Sector News",
+          "emoji": "🏭",
+          "articles": [
+            {
+              "title": "Moneycontrol Exclusive: Govt plans overhaul of tax administration for smooth GST rollout",
+              "description": "The government has readied plans for a major change in Indiaâs tax administration structure, including overhauling the Central Board of Excise and Customs (CBEC) to ensure a glitch-free roll-out of a nation-wide goods",
+              "url": "http://www.moneycontrol.com/news/business/moneycontrol-exclusive-govt-plans-overhaultax-administration-for-smooth-gst-rollout_7578021.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 14:42:19 +0530"
+            },
+            {
+              "title": "Bond bull market may pause but is far from over: Expert",
+              "description": "The benchmark 10-year government-security yield remained stuck in 8-7.5 percent range through all of 2015 and half of 2016, moving lower to sub-7 percent only when the RBI promised in April to reduce the system's liquid",
+              "url": "http://www.moneycontrol.com/news/economy/bond-bull-market-may-pauseis-farover-expert_7575741.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 10:54:17 +0530"
+            }
+          ]
+        },
+        {
+          "id": "ins_general",
+          "label": "Market News",
+          "emoji": "📰",
+          "articles": [
+            {
+              "title": "Sensex, Nifty wobbly; Hind Zinc, SBI, Force Motors most active",
+              "description": "Asian Paints, SBI, Tata Motors, HUL and Maruti Suzuki are top gainers while ONGC, Axis Bank, MM, Bajaj Auto and Hero MotoCorp are major losers in the Sensex.",
+              "url": "http://www.moneycontrol.com/news/local-markets/sensex-nifty-wobbly-hind-zinc-sbi-force-motors-most-active_7577801.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 14:00:44 +0530"
+            },
+            {
+              "title": "Scope for meaningful rate cuts going ahead: Neelkanth Mishra",
+              "description": "Credit Suisse' Neelkanth Mishra expects repo rate to fall to a decade low in the coming quarters. He says that beginning December the market may see a robust and widespread pick-up which may boost indices.",
+              "url": "http://www.moneycontrol.com/news/market-outlook/scope-for-meaningful-rate-cuts-going-ahead-neelkanth-mishra_7575461.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 10:33:49 +0530"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worldstock",
+      "label": "World Stocks",
+      "emoji": "🌐",
+      "subs": [
+        {
+          "id": "ws_us",
+          "label": "US Markets",
+          "emoji": "🇺🇸",
+          "articles": [
+            {
+              "title": "AI debt markets shudder as Nvidia's top 'banker' returns",
+              "description": "Fears about some companies' AI debt ramped higher Tuesday, a day after Jensen Huang's return as Nvidia CEO.",
+              "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Tue, 24 Nov 2026 21:52:05 GMT"
+            },
+            {
+              "title": "UK to pay 'participation' fee to deliver EU deals",
+              "description": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
+              "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 23:17:12 GMT"
+            },
+            {
+              "title": "Millions of people to see average monthly mortgage payments rise by £100",
+              "description": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
+              "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 14:00:20 GMT"
+            }
+          ]
+        },
+        {
+          "id": "ws_asia",
+          "label": "Asia Markets",
+          "emoji": "🌏",
+          "articles": [
+            {
+              "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
+              "description": "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Tue, 24 Nov 2026 00:01:04 GMT"
+            },
+            {
+              "title": "Asia made a big AI bet on Nvidia. What happens now?",
+              "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+              "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 23:08:12 GMT"
+            },
+            {
+              "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
+              "description": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
+              "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Thu, 26 Nov 2026 13:40:46 GMT"
+            },
+            {
+              "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+              "description": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+              "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 23:43:42 GMT"
+            },
+            {
+              "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+              "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+              "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Sun, 29 Nov 2026 23:03:44 GMT"
+            }
+          ]
+        },
+        {
+          "id": "ws_commodity",
+          "label": "Commodities",
+          "emoji": "🛢️",
+          "articles": [
+            {
+              "title": "Workload in IT to come down due to AI; jobs to reduce: Genpact",
+              "description": "But along with that the employment growth rates have started to dip, NV 'Tiger' Tyagarajan says. The percentage addition of employees in India will not be same as past. And due to advancements, a workforce with higher s",
+              "url": "http://www.moneycontrol.com/news/business/workloadit-to-come-down-due-to-ai-jobs-to-reduce-genpact_7577361.html",
+              "source": "moneycontrol.com",
+              "image": "",
+              "publishedAt": "Wed, 05 Oct 2016 13:39:13 +0530"
+            }
+          ]
+        },
+        {
+          "id": "ws_crypto",
+          "label": "Crypto",
+          "emoji": "₿",
+          "articles": [
+            {
+              "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+              "description": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+              "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 23:10:47 +0000"
+            },
+            {
+              "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+              "description": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+              "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+              "source": "coindesk.com",
+              "image": "https://cdn.sanity.io/images/s3y3vcno/production/80c232ab6ee71ec683b21c05c2e9a0c52cf8d6c4-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+              "publishedAt": "Sun, 29 Nov 2026 22:37:00 +0000"
+            },
+            {
+              "title": "Prediction market court moves will take some time: State of Crypto",
+              "description": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+              "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+              "source": "coindesk.com",
+              "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+              "publishedAt": "Sun, 29 Nov 2026 22:22:44 +0000"
+            },
+            {
+              "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+              "description": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+              "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+              "source": "coindesk.com",
+              "image": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+              "publishedAt": "Sun, 29 Nov 2026 18:27:05 +0000"
+            },
+            {
+              "title": "Here’s what happened in crypto today",
+              "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 13:22:00 +0000"
+            },
+            {
+              "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+              "description": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+              "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 13:18:00 +0000"
+            },
+            {
+              "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+              "description": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+              "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+              "source": "coindesk.com",
+              "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+              "publishedAt": "Sun, 29 Nov 2026 12:43:57 +0000"
+            },
+            {
+              "title": "AI agents can already move money — who is accountable when they get it wrong?",
+              "description": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+              "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 11:30:00 +0000"
+            },
+            {
+              "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+              "description": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+              "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 10:38:00 +0000"
+            },
+            {
+              "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+              "description": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+              "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg",
+              "publishedAt": "Sun, 29 Nov 2026 07:55:00 +0000"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
