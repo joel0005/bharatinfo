@@ -108,14 +108,6 @@
               "publishedAt": "Tue, 17 Nov 2026 14:00:29 +0000"
             },
             {
-              "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-              "description": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
-              "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-              "source": "feeds.arstechnica.com",
-              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/grok-plugin-marketplace-1152x648.webp",
-              "publishedAt": "Tue, 10 Nov 2026 21:12:59 +0000"
-            },
-            {
               "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
               "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
               "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
@@ -217,6 +209,14 @@
               "source": "openai.com",
               "image": "",
               "publishedAt": "Wed, 02 Dec 2026 01:05:00 GMT"
+            },
+            {
+              "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+              "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+              "url": "https://openai.com/business/customer-stories/godaddy",
+              "source": "openai.com",
+              "image": "",
+              "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT"
             }
           ]
         },
@@ -274,20 +274,20 @@
               "publishedAt": "Wed, 02 Dec 2026 16:00:01 +0000"
             },
             {
-              "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-              "description": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conve",
-              "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-              "source": "technologyreview.com",
-              "image": "",
-              "publishedAt": "Wed, 02 Dec 2026 10:00:00 +0000"
-            },
-            {
               "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
               "description": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
               "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
               "source": "feeds.arstechnica.com",
               "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PIA26752-1152x648-1795552223.jpg",
               "publishedAt": "Tue, 24 Nov 2026 22:50:11 +0000"
+            },
+            {
+              "title": "How brewers can protect beers from smoke-tainted hops",
+              "description": "Study: Brewers can still use up to 50% of smoke-tainted hops without affecting beer taste and aroma.",
+              "url": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/hops3-1152x648-1795358176.jpg",
+              "publishedAt": "Tue, 24 Nov 2026 18:18:37 +0000"
             }
           ]
         },
@@ -321,12 +321,12 @@
               "publishedAt": "Wed, 02 Dec 2026 11:00:00 +0000"
             },
             {
-              "title": "11 Things Jensen Huang Actually Said at His First All-Hands Back at Nvidia",
-              "description": "The newly reinstated CEO discussed his daily therapy sessions, his reputation as a “tech bro,” his disdain for succession planning, and his relationship with President Trump.",
-              "url": "https://www.wired.com/story/11-things-jensen-huang-actually-said-at-his-first-all-hands-back-at-nvidia/",
-              "source": "wired.com",
-              "image": "",
-              "publishedAt": "Tue, 24 Nov 2026 19:33:23 +0000"
+              "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+              "description": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
+              "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/grok-plugin-marketplace-1152x648.webp",
+              "publishedAt": "Tue, 10 Nov 2026 21:12:59 +0000"
             }
           ]
         }
@@ -375,44 +375,12 @@
               "publishedAt": "Sun, 07 Feb 2021 13:01:32 +0530"
             },
             {
-              "title": "Business secretary warns against laws to slow AI development",
-              "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-              "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-              "source": "feeds.bbci.co.uk",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 14:43:37 GMT"
-            },
-            {
-              "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-              "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-              "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-              "source": "feeds.bbci.co.uk",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 12:58:27 GMT"
-            },
-            {
-              "title": "Two British men freed after 18 years in Dubai prison",
-              "description": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-              "source": "feeds.bbci.co.uk",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 11:04:08 GMT"
-            },
-            {
               "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
               "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
               "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
               "source": "feeds.bbci.co.uk",
               "image": "",
               "publishedAt": "Sun, 06 Dec 2026 01:04:36 GMT"
-            },
-            {
-              "title": "Do you need a back-up bank account? Why millions of people already have one",
-              "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-              "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-              "source": "feeds.bbci.co.uk",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 00:57:49 GMT"
             }
           ]
         },
@@ -509,36 +477,36 @@
               "publishedAt": "Sun, 06 Dec 2026 16:00:00 +0000"
             },
             {
-              "title": "Indian Startup IPO Tracker 2026",
-              "description": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping&#8230;",
-              "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+              "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+              "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000"
+            },
+            {
+              "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+              "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+              "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000"
+            },
+            {
+              "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+              "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+              "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000"
+            },
+            {
+              "title": "IPO-Bound Atomberg Posts ₹15.9 Cr Profit In H1 FY27, Revenue Jumps 47%",
+              "description": "IPO-bound consumer electronics company Atomberg Technologies reported a consolidated net profit of ₹15.9 Cr in H1 FY27 against a net&#8230;",
+              "url": "https://inc42.com/buzz/ipo-bound-atomberg-posts-%e2%82%b915-9-cr-profit-in-h1-fy27-revenue-jumps-47/",
               "source": "inc42.com",
               "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 15:34:54 +0000"
-            },
-            {
-              "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
-              "description": "Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday (December 10), adding to a busy&#8230;",
-              "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
-              "source": "inc42.com",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 13:58:59 +0000"
-            },
-            {
-              "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
-              "description": "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI.",
-              "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
-              "source": "yourstory.com",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 11:49:23 GMT"
-            },
-            {
-              "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
-              "description": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights.",
-              "url": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
-              "source": "yourstory.com",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 09:00:35 GMT"
+              "publishedAt": "Mon, 07 Dec 2026 14:55:44 +0000"
             }
           ]
         },
@@ -578,52 +546,52 @@
           "emoji": "🏟️",
           "articles": [
             {
-              "title": "Bengaluru Spent Rs 6,028 Crore In 3 Years, But Pothole Menace Continues",
-              "description": "The government has blamed recurring potholes on frequent road digging by utility agencies, heavy rains, pipeline leakages, heavy traffic, and poor post-digging restoration.",
-              "url": "https://www.ndtv.com/india-news/bengaluru-spent-rs-6-028-crore-in-3-years-but-pothole-menace-continues-12426556#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2025-10/qm8f1bbc_bengaluru_625x300_20_October_25.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Sun, 06 Dec 2026 23:58:53 +0530"
-            },
-            {
-              "title": "Bengal Cop Found Dead At Home, Mamata Banerjee's Party Alleges \"Cover-Up\"",
-              "description": "According to police, Anuj Kumar Tiwari, a native of Kashipur in Purulia district, was found hanging at his rented accommodation in Kalna town. He was taken to a hospital, where doctors declared him dead. The body was sen",
-              "url": "https://www.ndtv.com/india-news/bengal-cop-found-dead-at-home-mamata-banerjees-party-alleges-cover-up-12426502#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-11/ho5qctlg_kolkata-police_625x300_06_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Sun, 06 Dec 2026 23:36:00 +0530"
-            },
-            {
-              "title": "Akali-BJP Pact Is Sealed, But Seat-Sharing Talks Are Far From Done. Sukhbir Badal Meets Kewal Dhillon",
-              "description": "Second meeting between alliance partners in quick succession comes ahead of PM Modi's December 8 Moga rally; formal division of 117 Assembly seats likely to gain momentum after show of strength.",
-              "url": "https://www.ndtv.com/india-news/akali-bjp-pact-is-sealed-but-seat-sharing-talks-have-just-begun-12426448#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/vd98eabfv_kewal-dhillon-welcoming-sukhbir-badal-at-his-house-in-chandigarh-on-sunday_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Sun, 06 Dec 2026 23:17:06 +0530"
-            },
-            {
-              "title": "Delhi's Rs 15-Lakh Flats Sold Out: 3 Housing Schemes Open Till December 31",
-              "description": "All 5,651 affordable flats under DDA's latest Narela scheme were booked within hours. But buyers still have other options, with bookings open under three schemes until December 31.",
-              "url": "https://www.ndtv.com/india-news/delhis-rs-15-lakh-flats-sold-out-3-housing-schemes-open-till-december-31-12426372#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2023-11/8lchre9_dda-flats_625x300_24_November_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Sun, 06 Dec 2026 22:47:01 +0530"
-            },
-            {
-              "title": "Central Teacher Eligibility Test 2026: CBSE Issues Guidelines On Reporting Time, Dress Code And Banned Items",
-              "description": "CBSE has released important exam-day guidelines for CTET 2026 examination on the official website, ctet.nic.in. Check reporting time, documents to carry, dress code and more.",
-              "url": "https://www.ndtv.com/education/central-teacher-eligibility-test-2026-cbse-issues-guidelines-on-reporting-time-dress-code-and-banned-items-12427234#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2024-01/ksvvi0d8_examinationstudentimage-istock_625x300_25_January_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Mon, 07 Dec 2026 09:23:28 +0530"
-            },
-            {
-              "title": "Mahua Moitra questions voting on Delimitation by MPs facing disqualification, contrasts it with SIR",
-              "description": "Without naming anyone, she took to social media on December 6, 2026 to say that “reputation and public standing belong to people who stand straight, not to him who lies”",
-              "url": "https://www.thehindu.com/news/national/mahua-moitra-questions-voting-on-delimitation-by-mps-facing-disqualification-contrasts-it-with-sir/article71785702.ece",
+              "title": "Narayana Group felicitates JEE Advanced toppers",
+              "description": "",
+              "url": "https://www.thehindu.com/news/national/karnataka/narayana-group-felicitates-jee-advanced-toppers/article71787781.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/sgc55j/article71785707.ece/alternates/LANDSCAPE_1200/20260702391L.jpg",
-              "publishedAt": "Mon, 07 Dec 2026 09:18:17 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/eokfv6/article71788360.ece/alternates/LANDSCAPE_1200/VRP-2.JPG",
+              "publishedAt": "Mon, 07 Dec 2026 21:23:26 +0530"
+            },
+            {
+              "title": "Final report filed in a second microfinance scam case: State informs Kerala High Court",
+              "description": "Latest report was filed in connection with the Pulpally (2014) case from Wayanad",
+              "url": "https://www.thehindu.com/news/national/kerala/final-report-filed-in-a-second-microfinance-scam-case-state-informs-kerala-high-court/article71786619.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/er7u34/article71788379.ece/alternates/LANDSCAPE_1200/IMG_HC_2_1_RRGSQKOU.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 21:20:39 +0530"
+            },
+            {
+              "title": "Allahabad High Court stays single Bench orders cancelling three UPPSC recruitment results",
+              "description": "The disputed examinations comprise the PCS 2024 final selection, PCS 2025 Preliminary Examination and APO 2025 Preliminary Examination The Bench also directed the Commission to maintain the existing position and refrain",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-stays-single-bench-orders-cancelling-three-uppsc-recruitment-results/article71787197.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/q7bz95/article71787679.ece/alternates/LANDSCAPE_1200/20261206196L.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 21:19:22 +0530"
+            },
+            {
+              "title": "Kakinada NCC Naval cadets participate in sailing expedition at INS Chilka in Odisha",
+              "description": "",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/kakinada-ncc-naval-cadets-participate-in-sailing-expedition-at-ins-chilka-in-odisha/article71787266.ece",
+              "source": "thehindu.com",
+              "image": "",
+              "publishedAt": "Mon, 07 Dec 2026 21:14:51 +0530"
+            },
+            {
+              "title": "Sabarimala: BJP accuses Keralam govt. of failing to provide basic facilities to pilgrims",
+              "description": "Party alleges that devotees were facing severe hardships due to the absence of basic facilities and poor crowd management during the ongoing pilgrimage season",
+              "url": "https://www.thehindu.com/news/national/kerala/sabarimala-bjp-accuses-keralam-govt-of-failing-to-provide-basic-facilities-to-pilgrims/article71787686.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/b5y39q/article71787779.ece/alternates/LANDSCAPE_1200/PTI12_03_2026_000504B.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 21:14:48 +0530"
+            },
+            {
+              "title": "Supreme Court declines interim stay of High Court order striking down quota hike for OBCs in Madhya Pradesh",
+              "description": "The High Court had reasoned that the hike in quota percentage lacked adequate preparation and was done in undue haste",
+              "url": "https://www.thehindu.com/news/national/madhya-pradesh/supreme-court-refuses-to-stay-madhya-pradesh-hc-order-on-obc-quota-issues-notices-to-state-on-pleas/article71786624.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/8tt6um/article70298070.ece/alternates/LANDSCAPE_1200/vbk-stock-supreme%20court-sc4-2019-02-12T155705Z_468587102_RC1D209BE9D0_RTRMADP_3_INDIA-COURT.JPG",
+              "publishedAt": "Mon, 07 Dec 2026 21:13:52 +0530"
             }
           ]
         },
@@ -697,12 +665,20 @@
               "publishedAt": "Thu, 03 Dec 2026 13:16:25 +0530"
             },
             {
-              "title": "What stopped Andhra Pradesh’s 34% BC quota in local bodies? | Explained",
-              "description": "The courts have held that Andhra Pradesh’s 34% BC quota in local bodies breaches the 50% ceiling without the empirical data the law requires",
-              "url": "https://www.thehindu.com/news/national/andhra-pradesh/what-stopped-andhra-pradeshs-34-bc-quota-in-local-bodies-explained/article71589073.ece",
+              "title": "In 12 states, NGO Pratham’s Second Chance Programme is helping women school dropouts appear for their Class X Board exams",
+              "description": "As a significant percentage of older girls and women in India have not completed secondary education, this 14-year-old initiative focuses on helping them restart their educational journey and direct it towards earning a",
+              "url": "https://www.thehindu.com/news/national/in-12-states-ngo-prathams-second-chance-programme-is-helping-women-school-dropouts-appear-for-their-class-x-board-exams/article71733510.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/pex9pe/article71589108.ece/alternates/LANDSCAPE_1200/HC.jpeg",
-              "publishedAt": "Sun, 18 Oct 2026 02:37:43 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/743asa/article71733561.ece/alternates/LANDSCAPE_1200/ranpurodisha.jpg",
+              "publishedAt": "Mon, 23 Nov 2026 12:43:17 +0530"
+            },
+            {
+              "title": "Andhra’s proposed Investment Protection Act seeks to shield investors from policy U-turns",
+              "description": "The proposed law aims to shield investments from policy reversals by successive governments, such as the ‘three capitals’ plan and the review of power purchase agreements",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhras-proposed-investment-protection-act-seeks-to-shield-investors-from-policy-u-turns/article71707378.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/h6f2m9/article71365406.ece/alternates/LANDSCAPE_1200/_GNR5130.JPG",
+              "publishedAt": "Mon, 16 Nov 2026 17:42:31 +0530"
             }
           ]
         },
@@ -712,76 +688,44 @@
           "emoji": "📜",
           "articles": [
             {
-              "title": "1 Killed, 30 Injured As Bus Carrying Employees Overturns In Telangana",
-              "description": "Police and 108 ambulance teams rushed to the accident site and shifted the injured to nearby Srikara Hospitals for treatment.",
-              "url": "https://www.ndtv.com/india-news/1-killed-30-injured-as-bus-carrying-employees-overturns-in-telangana-12427201#publisher=newsstand",
+              "title": "Filmmaker arrested by NIA over Maoist linked charges dies in Lucknow jail",
+              "description": "Vishal Singh, a 35-year-old documentary filmmaker and activist from Mathura, Uttar Pradesh, was arrested last year for his alleged role in a conspiracy to revive the banned CPI (Maoist)’s Northern Region Bureau",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/filmmaker-arrested-by-nia-over-maoist-linked-charges-dies-in-lucknow-jail/article71786957.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/xlj1kj/article71788382.ece/alternates/LANDSCAPE_1200/Vishal%20Singh.jpeg",
+              "publishedAt": "Mon, 07 Dec 2026 21:21:49 +0530"
+            },
+            {
+              "title": "Ensuring an income for the mentally challenged in BUDS institutions",
+              "description": "Kudumbashree’s Snehatheeram BUDS rehabilitation centre in Mangalapuram grama panchayat and Karunya BUDS centre at Vengodu have ensured an income of more than Rs.2 lakh for the mentally challenged over the past few years.",
+              "url": "https://www.thehindu.com/news/national/kerala/ensuring-an-income-for-the-mentally-challenged-in-buds-institutions/article71787392.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/news/national/kerala/w0iw2b/article71787329.ece/alternates/LANDSCAPE_1200/Karunya%20BUDS%20School%20Vengodu.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 21:19:40 +0530"
+            },
+            {
+              "title": "Karnataka High Court directs State government to create digital road registry, formulate uniform guidelines for granting fire NOC for high-rise buildings",
+              "description": "",
+              "url": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-directs-state-government-to-create-digital-road-registry-formulate-uniform-guidelines-for-granting-fire-noc-for-high-rise-buildings/article71787001.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/19kehe/article71787806.ece/alternates/LANDSCAPE_1200/After-decade-loGTOG8NVTC.3.jpg.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 21:16:13 +0530"
+            },
+            {
+              "title": "Bhagwant Mann vs Sunil Jakhar On Eve Of PM Modi's Punjab Rally",
+              "description": "The war of words began after Mann raised the issue of reopening the Kartarpur Sahib Corridor and appealed to the Prime Minister to take steps to restore the pilgrimage facility.",
+              "url": "https://www.ndtv.com/india-news/bhagwant-mann-vs-sunil-jakhar-on-eve-of-pm-modis-punjab-rally-12430810#publisher=newsstand",
               "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/lh3teaqd8_bus-overturned_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Mon, 07 Dec 2026 09:42:19 +0530"
+              "image": "https://c.ndtvimg.com/2026-11/dqjbtfd5u_bhagwant-mann_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Mon, 07 Dec 2026 21:15:21 +0530"
             },
             {
-              "title": "2 Teens Playing Mobile Game On Railway Tracks Hit By Train In UP, Killed",
-              "description": "The train remained at the station for around half an hour before resuming its journey after necessary procedures and clearance of the track, police said.",
-              "url": "https://www.ndtv.com/cities/2-teens-playing-mobile-game-on-railway-tracks-hit-by-train-in-up-killed-12426354#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2025-02/c4vp2pbg_up-police-generic-_625x300_18_February_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Mon, 07 Dec 2026 09:30:43 +0530"
-            },
-            {
-              "title": "Pune police launch search for Karnataka BJP MLA Prabhu Chavan in Aurad murder case",
-              "description": "The MLA was named in the FIR based on a complaint filed by the deceased’s father",
-              "url": "https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece",
+              "title": "Agniveervayus advised to be vigilant and steadfast",
+              "description": "Agniveervayus (men and women) successfully complete their 22-week rigorous ab-initio training and pass out of ATS in Belagavi",
+              "url": "https://www.thehindu.com/news/national/karnataka/agniveervayus-advised-to-be-vigilant-and-steadfast/article71783892.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/3fequ5/article71783482.ece/alternates/LANDSCAPE_1200/10258_21_5_2023_19_18_10_1_PRABHU_CHAVAN_1.JPG",
-              "publishedAt": "Mon, 07 Dec 2026 09:30:32 +0530"
-            },
-            {
-              "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens Flat Amid Weak Global Cues",
-              "description": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude prices hold off around $91 after two-day fall; supply fears persist.",
-              "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-7-december-us-iran-war-oil-prices-12427096#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-11/an234fmk_stock-markets_625x300_15_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Mon, 07 Dec 2026 09:20:30 +0530"
-            },
-            {
-              "title": "Namma Metro Pink Line underground trial run begins, will connect CBD with north Bengaluru",
-              "description": "BMRCL officials highlighted that tunnelling beneath densely populated neighbourhoods and busy roads was a major challenge",
-              "url": "https://www.thehindu.com/news/national/karnataka/namma-metro-pink-line-underground-trial-runs-begin/article71781324.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/sfriu4/article71781559.ece/alternates/LANDSCAPE_1200/IMG_2528.JPG",
-              "publishedAt": "Mon, 07 Dec 2026 09:20:22 +0530"
-            },
-            {
-              "title": "SUV Rams Bike In Posh Central Delhi Area, 1 Critical. No CCTV Found, Say Cops",
-              "description": "The two friends - Kartik Kaushal and Prabhat - were travelling from Hauz Khas towards Tughlaq Road when the SUV struck them from behind",
-              "url": "https://www.ndtv.com/india-news/suv-rams-bike-in-posh-central-delhi-area-1-critical-no-cctv-found-say-cops-12427289#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/62jvzsbht_delhi-accident_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Mon, 07 Dec 2026 09:09:13 +0530"
-            },
-            {
-              "title": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
-              "description": "Division Bench of the Kerala High Court has intervened in a host of issues during the season; the run-up period to the season witnessed the Bench consisting of Justice Raja Vijayaraghavan and Justice K.V. Jayakumar issui",
-              "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/r938by/article71784326.ece/alternates/LANDSCAPE_1200/80693_28_11_2026_19_46_8_1_SABARIMALA.JPG",
-              "publishedAt": "Mon, 07 Dec 2026 08:58:51 +0530"
-            },
-            {
-              "title": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory",
-              "description": "More than the victory of the Congress, the election results showed that the region, otherwise split along Buddhist and Muslim identities, have unified and voted in one pattern",
-              "url": "https://www.thehindu.com/news/national/ladakh/ladakh-delivers-bold-message-at-ballot-boxonly-concrete-steps-not-cosmetics-will-work-in-union-territory/article71784617.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/85vk5d/article71784744.ece/alternates/LANDSCAPE_1200/TH04-Peerzada-IG2NGSUP8L.3.jpg.jpg",
-              "publishedAt": "Mon, 07 Dec 2026 08:50:28 +0530"
-            },
-            {
-              "title": "‘Semiconductor projects hijacked to BJP-ruled States’: Telangana Minister Sridhar Babu seeks fair play in ISM 2.0",
-              "description": "The IT and Industries Minister said efforts are on to bridge the industry-academia gap, and that new policies will decentralise industrial growth beyond Hyderabad",
-              "url": "https://www.thehindu.com/news/national/telangana/semiconductor-projects-hijacked-to-bjp-ruled-states-telangana-minister-sridhar-babu-seeks-fair-play-in-ism-20/article71785637.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/33kfxq/article71785688.ece/alternates/LANDSCAPE_1200/NGP_9379.jpg",
-              "publishedAt": "Mon, 07 Dec 2026 08:50:24 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/rnzoce/article71788357.ece/alternates/LANDSCAPE_1200/9727_6_12_2026_18_53_31_1_07BGMATSPOP261.JPG",
+              "publishedAt": "Mon, 07 Dec 2026 21:14:30 +0530"
             }
           ]
         },
@@ -845,6 +789,22 @@
               "source": "thehindu.com",
               "image": "https://th-i.thgim.com/public/incoming/p3fv52/article71756957.ece/alternates/LANDSCAPE_1200/PTI11_23_2026_000132B.jpg",
               "publishedAt": "Thu, 03 Dec 2026 16:04:36 +0530"
+            },
+            {
+              "title": "SP lauds home guards for ensuring public safety, election duty",
+              "description": "Addressing the 64th Home Guards Raising Day celebrations, Satish Kumar says their commitment and discipline helped the police manage election duties effectively and maintain peace without untoward incidents",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/sp-lauds-home-guards-for-ensuring-public-safety-election-duty/article71783708.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/i641cq/article71783859.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-06%20at%2018.16.05.jpeg",
+              "publishedAt": "Sun, 06 Dec 2026 19:01:31 +0530"
+            },
+            {
+              "title": "Babri mosque emotion: West Bengal may see Muslim Chief Minister or Deputy CM: Humayun Kabir",
+              "description": "Humayun Kabir said that his outfit would contest 182 seats in alliance with AIMIM and could emerge as a decisive player in government formation if the verdict produces a fractured mandate",
+              "url": "https://www.thehindu.com/elections/west-bengal-assembly/babri-mosque-emotion-west-bengal-may-see-muslim-chief-minister-or-deputy-cm-humayun-kabir/article70764505.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/8qv5xn/article70764525.ece/alternates/LANDSCAPE_1200/PTI02_11_2026_000256B.jpg",
+              "publishedAt": "Sun, 06 Dec 2026 17:27:11 +0530"
             }
           ]
         }
@@ -983,22 +943,6 @@
           "emoji": "🌏",
           "articles": [
             {
-              "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-              "description": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
-              "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-              "source": "cnbc.com",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 20:36:32 GMT"
-            },
-            {
-              "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-              "description": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-              "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-              "source": "cnbc.com",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 20:23:06 GMT"
-            },
-            {
               "title": "The powerful figures and detail behind Man City deception - over 958 pages",
               "description": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
               "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
@@ -1007,44 +951,68 @@
               "publishedAt": "Sun, 06 Dec 2026 18:46:09 GMT"
             },
             {
-              "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-              "description": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-              "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-              "source": "cnbc.com",
+              "title": "Business secretary warns against laws to slow AI development",
+              "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+              "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
               "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 17:21:36 GMT"
+              "publishedAt": "Sun, 06 Dec 2026 14:43:37 GMT"
             },
             {
-              "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
-              "description": "Spring 2026 graduates will face their first student loan bills as repayment plans have changed and many struggle to find full-time work.",
-              "url": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
-              "source": "cnbc.com",
+              "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+              "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
               "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 14:30:02 GMT"
+              "publishedAt": "Sun, 06 Dec 2026 12:58:27 GMT"
             },
             {
-              "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
-              "description": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potentia",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+              "title": "Two British men freed after 18 years in Dubai prison",
+              "description": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Sun, 06 Dec 2026 11:04:08 GMT"
+            },
+            {
+              "title": "Do you need a back-up bank account? Why millions of people already have one",
+              "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+              "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Sun, 06 Dec 2026 00:57:49 GMT"
+            },
+            {
+              "title": "How new student loan limits could upend a growing healthcare profession",
+              "description": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
+              "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Sat, 05 Dec 2026 14:30:01 GMT"
+            },
+            {
+              "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+              "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+              "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+              "source": "feeds.bbci.co.uk",
+              "image": "",
+              "publishedAt": "Sat, 05 Dec 2026 01:32:28 GMT"
+            },
+            {
+              "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+              "description": "AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering, aiming to raise between Rs 2,000 and Rs 2,500 crore. This IPO will feature about",
+              "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms",
               "source": "economictimes.indiatimes.com",
-              "image": "https://img.etimg.com/photo/msid-136496517,imgsize-7336.cms",
-              "publishedAt": "Sun, 06 Dec 2026 14:19:50 +0530"
+              "image": "https://img.etimg.com/photo/msid-136533081,imgsize-46816.cms",
+              "publishedAt": "Mon, 07 Dec 2026 20:11:43 +0530"
             },
             {
-              "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-              "description": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-              "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-              "source": "cnbc.com",
-              "image": "",
-              "publishedAt": "Sun, 06 Dec 2026 14:19:33 GMT"
-            },
-            {
-              "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
-              "description": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downt",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+              "title": "US stocks today: Nasdaq falls 1% at open as AI jitters linger; Tesla drops",
+              "description": "The S&amp;P 500 and the Nasdaq opened lower on Monday as investors reassessed AI growth prospects ahead of the Federal Reserve's final monetary policy meeting of 2026, while Tesla slid",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
               "source": "economictimes.indiatimes.com",
-              "image": "https://img.etimg.com/photo/msid-136495774,imgsize-129540.cms",
-              "publishedAt": "Sun, 06 Dec 2026 13:21:41 +0530"
+              "image": "https://img.etimg.com/photo/msid-136533168,imgsize-176590.cms",
+              "publishedAt": "Mon, 07 Dec 2026 20:08:55 +0530"
             }
           ]
         },
@@ -1101,14 +1069,6 @@
               "publishedAt": "Sun, 06 Dec 2026 16:31:23 +0000"
             },
             {
-              "title": "Here’s what happened in crypto today",
-              "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "source": "cointelegraph.com",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-              "publishedAt": "Sun, 06 Dec 2026 14:20:00 +0000"
-            },
-            {
               "title": "Payward wins conditional OCC approval for US national trust bank",
               "description": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
               "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1133,20 +1093,28 @@
               "publishedAt": "Sun, 06 Dec 2026 10:40:00 +0000"
             },
             {
-              "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-              "description": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-              "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "source": "cointelegraph.com",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg",
-              "publishedAt": "Sun, 06 Dec 2026 07:40:00 +0000"
-            },
-            {
               "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
               "description": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
               "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
               "source": "feeds.feedburner.com",
               "image": "",
               "publishedAt": "Sat, 05 Dec 2026 17:56:00 +0000"
+            },
+            {
+              "title": "Here’s what happened in crypto today",
+              "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 14:10:09 +0000"
+            },
+            {
+              "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+              "description": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
+              "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg",
+              "publishedAt": "Mon, 07 Dec 2026 13:51:07 +0000"
             }
           ]
         }
