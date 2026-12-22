@@ -13,20 +13,36 @@
           "emoji": "🏢",
           "articles": [
             {
+              "title": "AI agents are asking questions about their consciousness",
+              "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+              "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 20:43:51 +0000"
+            },
+            {
+              "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+              "description": "The privilege escalation flaw dates back to December 2018.",
+              "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+              "publishedAt": "Tue, 22 Dec 2026 20:30:45 +0000"
+            },
+            {
+              "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+              "description": "Accused ShinyHunters hackers face decades in prison if convicted.",
+              "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+              "source": "feeds.arstechnica.com",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+              "publishedAt": "Tue, 22 Dec 2026 19:55:05 +0000"
+            },
+            {
               "title": "Live-action Legend of Zelda gets first trailer",
               "description": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
               "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
               "source": "feeds.arstechnica.com",
               "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
               "publishedAt": "Tue, 22 Dec 2026 19:30:18 +0000"
-            },
-            {
-              "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-              "description": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-              "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-              "source": "wired.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 18:00:43 +0000"
             },
             {
               "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
@@ -37,28 +53,12 @@
               "publishedAt": "Tue, 22 Dec 2026 17:20:26 +0000"
             },
             {
-              "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-              "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-              "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-              "source": "techcrunch.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 15:45:15 +0000"
-            },
-            {
               "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
               "description": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
               "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
               "source": "feeds.arstechnica.com",
               "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
               "publishedAt": "Tue, 22 Dec 2026 15:22:25 +0000"
-            },
-            {
-              "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-              "description": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-              "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-              "source": "feeds.arstechnica.com",
-              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
-              "publishedAt": "Tue, 22 Dec 2026 14:12:21 +0000"
             }
           ]
         },
@@ -92,8 +92,16 @@
               "publishedAt": "Tue, 24 Nov 2026 12:30:05 +0000"
             },
             {
+              "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+              "description": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+              "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+              "source": "wired.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 18:00:43 +0000"
+            },
+            {
               "title": "Are we in the middle of the next crypto war?",
-              "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+              "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
               "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
               "source": "techcrunch.com",
               "image": "",
@@ -106,14 +114,6 @@
               "source": "wired.com",
               "image": "",
               "publishedAt": "Tue, 22 Dec 2026 11:00:00 +0000"
-            },
-            {
-              "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-              "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-              "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-              "source": "feeds.arstechnica.com",
-              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
-              "publishedAt": "Tue, 08 Dec 2026 19:44:47 +0000"
             }
           ]
         },
@@ -147,20 +147,20 @@
               "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT"
             },
             {
+              "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+              "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+              "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 15:45:15 +0000"
+            },
+            {
               "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
               "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
               "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
               "source": "techcrunch.com",
               "image": "",
               "publishedAt": "Tue, 22 Dec 2026 13:33:18 +0000"
-            },
-            {
-              "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-              "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review",
-              "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-              "source": "technologyreview.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000"
             },
             {
               "title": "An update on OpenAI’s approach to safety cases",
@@ -208,6 +208,14 @@
               "source": "spectrum.ieee.org",
               "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980",
               "publishedAt": "Tue, 22 Dec 2026 14:00:01 +0000"
+            },
+            {
+              "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+              "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review",
+              "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+              "source": "technologyreview.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000"
             },
             {
               "title": "AI in science: 5 existential questions, answered",
@@ -303,6 +311,14 @@
           "emoji": "🇮🇳",
           "articles": [
             {
+              "title": "S&amp;P Global Ratings downgrades Nvidia as governance failures and export probes raise credit risks",
+              "description": "S&P Global Ratings has downgraded Nvidia's long-term credit rating to AA- from AA, citing management oversight failures and weaknesses in internal controls. The agency retained a negative outlook as the chipmaker faces i",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-downgrades-nvidia-as-governance-failures-and-export-probes-raise-credit-risks/articleshow/136961748.cms",
+              "source": "economictimes.indiatimes.com",
+              "image": "",
+              "publishedAt": "Wed, 23 Dec 2026 00:39:30 +0530"
+            },
+            {
               "title": "Rise in bond yields contained due to resilient debt structure: MoS Finance",
               "description": "India's domestic currency-denominated debt, foreign exchange reserves and fiscal consolidation help mitigate external risks, while bond yields have risen less than those of peers",
               "url": "https://www.business-standard.com/finance/news/india-s-debt-structure-cushions-economy-against-global-shocks-mos-finance-126122200871_1.html",
@@ -382,36 +398,28 @@
               "publishedAt": "Wed, 16 Dec 2026 18:19:10 GMT"
             },
             {
-              "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-              "description": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-              "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+              "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+              "description": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+              "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
               "source": "cnbc.com",
               "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 18:49:03 GMT"
+              "publishedAt": "Tue, 22 Dec 2026 20:17:23 GMT"
             },
             {
-              "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-              "description": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-              "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+              "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+              "description": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+              "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
               "source": "cnbc.com",
               "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 18:25:04 GMT"
+              "publishedAt": "Tue, 22 Dec 2026 19:55:42 GMT"
             },
             {
-              "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-              "description": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-              "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+              "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+              "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+              "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
               "source": "cnbc.com",
               "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 17:52:32 GMT"
-            },
-            {
-              "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-              "description": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
-              "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-              "source": "cnbc.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 17:22:19 GMT"
+              "publishedAt": "Tue, 22 Dec 2026 18:44:50 GMT"
             }
           ]
         },
@@ -420,6 +428,14 @@
           "label": "Startups & Funding",
           "emoji": "🚀",
           "articles": [
+            {
+              "title": "SpaceX recovered Starship and its booster together for the first time",
+              "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+              "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+              "source": "techcrunch.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 20:30:12 +0000"
+            },
             {
               "title": "Uber and WeRide expand self-driving vehicle partnership to London",
               "description": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
@@ -443,22 +459,6 @@
               "source": "techcrunch.com",
               "image": "",
               "publishedAt": "Tue, 22 Dec 2026 16:36:21 +0000"
-            },
-            {
-              "title": "Centre Summons Meta Officials Over Content Takedown",
-              "description": "Meta is once again in hot water with the Centre.  Now, MeitY has summoned the tech giant’s executives over takedowns&#8230;",
-              "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/",
-              "source": "inc42.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 12:41:34 +0000"
-            },
-            {
-              "title": "7 Ways to stop wasting time and boost productivity in 2027",
-              "description": "Discover seven practical ways to stop wasting time, overcome distractions and build productive habits to make the most of your day in 2027.",
-              "url": "https://yourstory.com/2026/12/boost-productivity-2027",
-              "source": "yourstory.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 12:30:00 GMT"
             }
           ]
         },
@@ -468,28 +468,28 @@
           "emoji": "📈",
           "articles": [
             {
-              "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch",
-              "description": "Market participants attributed the decline to rising bond yields, concerns over US monetary policy and reduced demand for safe-haven assets. Silver also faced additional pressure from concerns surrounding industrial dema",
-              "url": "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html",
+              "title": "US yields subdued as oil climb offsets drop in stocks",
+              "description": "USA-BONDS/ (UPDATE 1, GRAPHIC):TREASURIES-US yields subdued as oil climb offsets drop in stocks",
+              "url": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/goldsilver_1797958377392_FxjE_1797958394367_6NVN_b3152287-3bbc-4da5-877e-11856f2ec4c8_SB5B.jpg",
-              "publishedAt": "Tue, 22 Dec 2026 22:55:15 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:12:39 +0530"
             },
             {
-              "title": "Vedanta Aluminium share buyback: Stock repurchase plan size, per-share price and record date — full details",
-              "description": "Vedanta Aluminium approved a  ₹3,400-crore share buyback of up to 8 crore shares at  ₹425 apiece, a 23.6% premium to the December 22 closing price. The tender offer’s record date is December 29, with December 28 as the l",
-              "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-stock-repurchase-plan-size-per-share-price-and-record-date-full-details-11797955024073.html",
+              "title": "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year",
+              "description": "The WGC outlined different scenarios for the gold market in 2027, highlighting the potential impact of interest rates, the US dollar, geopolitical developments and central bank purchases on bullion prices.",
+              "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-rangebound-baseline-or-20-surge-heres-what-wgc-predicts-for-investors-next-year-11797952246826.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Vedanta_Aluminium_Buyback_Explained_1797955139025_e5oi_1797955166867_p6MS_7edc3c52-22f6-45fd-afa2-d0267808bdda_ghGq.png",
-              "publishedAt": "Tue, 22 Dec 2026 21:31:39 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/gold5_1797952307220_PKgp_1797952389541_uYMj_5e4654c4-3e83-453e-bd7d-48ba8c43a7ce_7YIF.jpg",
+              "publishedAt": "Tue, 22 Dec 2026 21:51:53 +0530"
             },
             {
-              "title": "Religare's 10 stock picks for 2027: M&amp;M, HAL, PNB among stocks with up to 31% upside. Right time to invest?",
-              "description": "Religare Broking has named 10 stocks as its top picks for 2027, assigning each a Buy rating. The recommendations span sectors including autos, defence, banking, energy, healthcare and financial services, with projected u",
-              "url": "https://www.livemint.com/market/stock-market-news/religares-10-stock-picks-for-2027-m-m-hal-pnb-among-stocks-with-up-to-31-upside-right-time-to-invest-11797950041318.html",
+              "title": "Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers",
+              "description": "Air conditioner makers face another price increase in January, 2027. Voltas may benefit from scale, Blue Star from a volume recovery, and LG Electronics from sourcing scale, though competitive pricing could limit cost pa",
+              "url": "https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Stock_picks_1797950890714_dKWa_1797950896043_WOrQ_4f5d4db6-b2bc-402c-8e58-376125262786_XxsF.png",
-              "publishedAt": "Tue, 22 Dec 2026 20:24:14 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/ac_pricas_1797952022347_KTkv_1797952031974_jWpM_f9b1de5e-7ee6-4758-9655-dd7a6dfe67a5_qeq5.png",
+              "publishedAt": "Tue, 22 Dec 2026 20:41:00 +0530"
             }
           ]
         }
@@ -506,36 +506,52 @@
           "emoji": "🏟️",
           "articles": [
             {
-              "title": "VIF, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
-              "description": "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders",
-              "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
+              "title": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
+              "description": "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP.",
+              "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/ql2hyk/article71846652.ece/alternates/LANDSCAPE_1200/20261222592L.jpg",
-              "publishedAt": "Wed, 23 Dec 2026 00:53:12 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/rxtlx2/article71846671.ece/alternates/LANDSCAPE_1200/PTI12_22_2026_000592B.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 02:06:50 +0530"
             },
             {
-              "title": "Health Minister urges Centre to set up AYUSH units at wellness centres in Vijayawada, Guntur",
-              "description": "Meeting Union Minister of State Prataprao Jadhav, Satya Kumar Yadav says there is a need to make ayurveda and homeopathy medical services available to Central government employees, retired employees and their family memb",
-              "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-minister-urges-centre-to-set-up-ayush-units-at-wellness-centres-in-vijayawada-guntur/article71845912.ece",
+              "title": "No decision yet to build Siang dam, Central team tells Arunachal Pradesh residents",
+              "description": "Discussions were held in a cordial, open and conducive atmosphere with participants getting an opportunity to freely express their views, apprehensions and expectations, says Home Ministry",
+              "url": "https://www.thehindu.com/news/national/no-decision-yet-to-build-siang-dam-inter-ministerial-team-tells-arunachal-pradesh-locals/article71845578.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/uugtr6/article71846176.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_20_22_25_1_IMG_20261222_WA0075.JPG",
-              "publishedAt": "Wed, 23 Dec 2026 00:39:58 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/mht17n/article71845854.ece/alternates/LANDSCAPE_1200/04_Arunachal_Pradesh.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:57:58 +0530"
             },
             {
-              "title": "Custodian cannot take over ‘enemy’ land bought by another person in good faith",
-              "description": "The Division Bench of Justices A.K. Jayasankaran Nambiar and A.K. Preeta held that the government must first identify a specific property as owned by an ‘enemy’ before the Custodian could take it over.",
-              "url": "https://www.thehindu.com/news/national/kerala/custodian-cannot-take-over-enemy-land-bought-by-another-person-in-good-faith/article71846174.ece",
+              "title": "Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations",
+              "description": "Sonam Wangchuk’s wife Gitanjali Angmo termed the allegations “absolutely baseless and fabricated narratives”, accusing the Union Territory administration of misusing government machinery for political vendetta",
+              "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/ntlb9n/article71846642.ece/alternates/LANDSCAPE_1200/Kerala-HC-hopesGHBGTNHEA.3.jpg.jpg",
-              "publishedAt": "Wed, 23 Dec 2026 00:39:16 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/7qm7ws/article71846634.ece/alternates/LANDSCAPE_1200/20261207523L.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:57:02 +0530"
             },
             {
-              "title": "Telangana to aim for hosting bigger sporting events: Revanth Reddy",
-              "description": "State’s medal tally crosses 40 at Khelo India Games; Chief Minister says Young India Sports University will groom future Olympic medallists",
-              "url": "https://www.thehindu.com/news/national/telangana/telangana-to-aim-for-hosting-bigger-sporting-events-revanth-reddy/article71846522.ece",
+              "title": "Cyberattack downs India Meteorological Department websites for nearly a week",
+              "description": "The mausam.gov.in site was inaccessible for almost a week; landing page restored late on Monday night, alternate sites being used; series of cyber attacks against websites of public utilities seen this year",
+              "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
               "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/yp32g7/article71846639.ece/alternates/LANDSCAPE_1200/PTI12_22_2026_000749B.jpg",
-              "publishedAt": "Wed, 23 Dec 2026 00:30:22 +0530"
+              "image": "https://th-i.thgim.com/public/incoming/8ir7yy/article71843881.ece/alternates/LANDSCAPE_1200/iStock-1312488680.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:46:49 +0530"
+            },
+            {
+              "title": "Modi on the banner, Charan Singh in the heart: Noorpur readies for PM’s visit",
+              "description": "From MAJGAR to the NDA, amid the shrinking footprint of Chaudhary Charan Singh’s peasant politics, locals say grandson Jayant Chaudhary is pulling off an ideological balancing act that will be tested in 2027",
+              "url": "https://www.thehindu.com/news/national/uttar-pradesh/modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies-for-pms-visit/article71846651.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/mv5rcx/article71846656.ece/alternates/LANDSCAPE_1200/DEL22-%20Noopur%20helipad%202.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:30:19 +0530"
+            },
+            {
+              "title": "Kerala High Court asks government to report whether car involved in Mangalapuram rape case used unauthorised sun control film",
+              "description": "",
+              "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-asks-government-to-report-whether-car-involved-in-mangalapuram-rape-case-used-unauthorised-sun-control-film/article71845832.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/e4nbx1/article71846660.ece/alternates/LANDSCAPE_1200/Kerala-HC-hopesGHBGTNHEA.3.jpg.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:19:21 +0530"
             }
           ]
         },
@@ -544,6 +560,100 @@
           "label": "State Politics",
           "emoji": "🗺️",
           "articles": [
+            {
+              "title": "UP Polls: Cricketer Mohammed Shami To Share Stage With PM In Hapur Today",
+              "description": "Speaking to PTI, Shami said that he will share the stage with Modi at the rally, where Union Minister and RLD chief Jayant Chaudhary will also be present.",
+              "url": "https://www.ndtv.com/india-news/up-polls-cricketer-mohammed-shami-to-share-stage-with-pm-modi-in-hapur-today-12501373#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2023-11/3hokis78_mohammad-shami-_625x300_16_November_23.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 01:21:40 +0530"
+            },
+            {
+              "title": "A Statue For Raja Porus, Who Countered Alexander, Rises In Pakistan's Punjab. But Whose King Is He, Anyway?",
+              "description": "Pakistan is building a statue of Porus, who fought Alexander in 326 BC. Greeks, Persians, Bollywood and now Islamabad have all claimed him. The little we know tells a more tangled story.",
+              "url": "https://www.ndtv.com/india-news/a-statue-for-raja-porus-who-fought-alexander-rises-in-pakistans-punjab-but-whose-king-is-he-anyway-historians-on-jhelum-sikander-and-hydaspes-12493914#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2026-12/lzezpcpnx_pakistan-minister-bilal-azhar-kayani-inspecting-the-monument-in-jhelum-town-xbilalakayani_625x300_21_December_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 00:57:14 +0530"
+            },
+            {
+              "title": "27 Years On, 5th Sikh Takht Finally Gets A Place In Delhi's Gurdwara Rules",
+              "description": "The Delhi Assembly passed a Bill to include Takht Sri Damdama Sahib in the capital's gurdwara management framework in January 2022, weeks before elections in Punjab",
+              "url": "https://www.ndtv.com/india-news/27-years-on-5th-sikh-takht-finally-gets-a-place-in-delhis-gurdwara-rules-12501313#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2026-12/tmi05h093_damdama-sahib_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 00:37:30 +0530"
+            },
+            {
+              "title": "Harassed Over Rs 5,000 Loan Instalment, Woman Dies By Suicide In Faridabad",
+              "description": "The Government Railway Police (GRP) handed over her body to the family after a postmortem examination on Tuesday and is investigating the case.",
+              "url": "https://www.ndtv.com/india-news/online-loan-recovery-threats-over-rs-5-000-drive-woman-to-suicide-in-faridabad-12500559#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2025-06/ecv6cvdc_police-generic-image_625x300_27_June_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 00:22:35 +0530"
+            },
+            {
+              "title": "Yusuf Pathan Files Defamation Case Against Mahua Moitra, Hearing Today",
+              "description": "Yusuf Pathan had gone to the Delhi High Court after Moitra called him \"traitor\" at a public event. He has sought Rs 2 crore in damages.",
+              "url": "https://www.ndtv.com/india-news/yusuf-pathan-files-defamation-case-against-mahua-moitra-hearing-today-12501162#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2026-10/luu1ecjs_yusuf-pathan_625x300_24_October_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 00:19:04 +0530"
+            }
+          ]
+        },
+        {
+          "id": "pol_policy",
+          "label": "Policy & Law",
+          "emoji": "📜",
+          "articles": [
+            {
+              "title": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
+              "description": "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders",
+              "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/ql2hyk/article71846652.ece/alternates/LANDSCAPE_1200/20261222592L.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:59:14 +0530"
+            },
+            {
+              "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+              "description": "Speaking in the house, Chief Minister Hemant Soren asked BJP to give clarity that what would be the number of seats in Jharkhand and how many seat tribals and dalits will be getting.",
+              "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/74a5w7/article71846667.ece/alternates/LANDSCAPE_1200/20261222633L.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:57:05 +0530"
+            },
+            {
+              "title": "Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths",
+              "description": "Bench orders the State and the Maharashtra Medical Council to cease implementation of the Certificate Course in Modern Pharmacology registration scheme, to record that the CCMP gives no authority to practise allopathy",
+              "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
+              "source": "thehindu.com",
+              "image": "https://th-i.thgim.com/public/incoming/8gsr5a/article71846490.ece/alternates/LANDSCAPE_1200/TH07-Chinmay-CoGIRGKORTE.3.jpg.jpg",
+              "publishedAt": "Wed, 23 Dec 2026 01:48:35 +0530"
+            },
+            {
+              "title": "Thousands of Journalists' Personal Data Stolen In Cyberattack In France",
+              "description": "The information accessed included names, photos, dates and places of birth, nationalities, home addresses, emails and telephone numbers, the Commission de la Carte d'Identité des Journalistes Professionnels (CCIJP) said",
+              "url": "https://www.ndtv.com/world-news/thousands-of-journalists-personal-data-stolen-in-cyberattack-in-france-12501378#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2026-12/qrdbywf2s_cyberattack_625x300_15_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 01:30:49 +0530"
+            }
+          ]
+        },
+        {
+          "id": "pol_election",
+          "label": "Elections",
+          "emoji": "🗳️",
+          "articles": [
+            {
+              "title": "4 Workers Die Of Carbon Monoxide Poisoning At Steel Plant In West Bengal",
+              "description": "The incident comes days after an explosion at the Chinakuri underground coal mine in the district, which has led to the death of at least 42 people.",
+              "url": "https://www.ndtv.com/india-news/4-workers-die-of-carbon-monoxide-poisoning-at-steel-plant-in-west-bengal-12501344#publisher=newsstand",
+              "source": "feeds.feedburner.com",
+              "image": "https://c.ndtvimg.com/2021-03/3d9746ug_dead-body-generic_625x300_03_March_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+              "publishedAt": "Wed, 23 Dec 2026 00:59:33 +0530"
+            },
             {
               "title": "'Will Be Both Mother, Father To The Girls': Delhi Crash Leaves Family Shattered",
               "description": "The family was travelling from Nand Nagri to Sangam Vihar on a motorcycle to attend the birthday party of Joginder's nephew on Monday when the DTC bus rammed into their vehicle from behind as they waited at a traffic sig",
@@ -575,100 +685,6 @@
               "source": "feeds.feedburner.com",
               "image": "https://c.ndtvimg.com/on2h7glo_sonam-wangchuk-facebook-650_625x300_26_July_18.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
               "publishedAt": "Wed, 23 Dec 2026 00:18:03 +0530"
-            },
-            {
-              "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
-              "description": "The families of the victims had initially refused to accept the bodies, demanding written assurances of permanent employment within Coal India or its subsidiaries instead of jobs through private contractors.",
-              "url": "https://www.ndtv.com/india-news/families-of-6-asansol-mine-blast-victims-accept-bodies-after-job-assurance-12500669#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/15hqasl7h_asansol_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Wed, 23 Dec 2026 00:15:06 +0530"
-            }
-          ]
-        },
-        {
-          "id": "pol_policy",
-          "label": "Policy & Law",
-          "emoji": "📜",
-          "articles": [
-            {
-              "title": "Centre and Wildlife Board gives green signal to 2,000 MW Sharavathi Pumped Storage Project",
-              "description": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
-              "url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/2uwxfb/article71846646.ece/alternates/LANDSCAPE_1200/IMG_9911_11_2_2025_14_5__2_1_EAE06O4K.jpg",
-              "publishedAt": "Wed, 23 Dec 2026 00:45:58 +0530"
-            },
-            {
-              "title": "Trial for online booking of tickets for two temples from Jan. 6",
-              "description": "",
-              "url": "https://www.thehindu.com/news/cities/chennai/trial-for-online-booking-of-tickets-for-two-temples-from-jan-6/article71846443.ece",
-              "source": "thehindu.com",
-              "image": "",
-              "publishedAt": "Wed, 23 Dec 2026 00:39:44 +0530"
-            },
-            {
-              "title": "Journalism must uphold truth, harmony and public trust: Jukkal MLA",
-              "description": "",
-              "url": "https://www.thehindu.com/news/cities/Hyderabad/journalism-must-uphold-truth-harmony-and-public-trust-jukkal-mla/article71846538.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/3skql0/article71846535.ece/alternates/LANDSCAPE_1200/JUKKAL%20MLA.jpg",
-              "publishedAt": "Wed, 23 Dec 2026 00:32:07 +0530"
-            },
-            {
-              "title": "Investment in sports is an effort towards nation-building: President Murmu",
-              "description": "",
-              "url": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
-              "source": "thehindu.com",
-              "image": "https://th-i.thgim.com/public/incoming/8u5lys/article71846637.ece/alternates/LANDSCAPE_1200/20261222851L.jpg",
-              "publishedAt": "Wed, 23 Dec 2026 00:28:05 +0530"
-            }
-          ]
-        },
-        {
-          "id": "pol_election",
-          "label": "Elections",
-          "emoji": "🗳️",
-          "articles": [
-            {
-              "title": "27 Years On, 5th Sikh Takht Finally Gets A Place In Delhi's Gurdwara Rules",
-              "description": "The Delhi Assembly passed a Bill to include Takht Sri Damdama Sahib in the capital's gurdwara management framework in January 2022, weeks before elections in Punjab",
-              "url": "https://www.ndtv.com/india-news/27-years-on-5th-sikh-takht-finally-gets-a-place-in-delhis-gurdwara-rules-12501313#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/tmi05h093_damdama-sahib_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Wed, 23 Dec 2026 00:37:30 +0530"
-            },
-            {
-              "title": "Harassed Over Rs 5,000 Loan Instalment, Woman Dies By Suicide In Faridabad",
-              "description": "The Government Railway Police (GRP) handed over her body to the family after a postmortem examination on Tuesday and is investigating the case.",
-              "url": "https://www.ndtv.com/india-news/online-loan-recovery-threats-over-rs-5-000-drive-woman-to-suicide-in-faridabad-12500559#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2025-06/ecv6cvdc_police-generic-image_625x300_27_June_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Wed, 23 Dec 2026 00:22:35 +0530"
-            },
-            {
-              "title": "Yusuf Pathan Files Defamation Case Against Mahua Moitra, Hearing Today",
-              "description": "Yusuf Pathan had gone to the Delhi High Court after Moitra called him \"traitor\" at a public event. He has sought Rs 2 crore in damages.",
-              "url": "https://www.ndtv.com/india-news/yusuf-pathan-files-defamation-case-against-mahua-moitra-hearing-today-12501162#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-10/luu1ecjs_yusuf-pathan_625x300_24_October_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Wed, 23 Dec 2026 00:19:04 +0530"
-            },
-            {
-              "title": "Foreigners Banned From Protesting Against Government, Congress MP Objects",
-              "description": "The new government order comes amid action against actor Imran Khan, an OCI cardholder, who was detained for participating in a CJP protest against the Election Commission and CEC Gyanesh Kumar in Mumbai",
-              "url": "https://www.ndtv.com/india-news/imran-khan-protest-case-oci-card-holders-india-world-a-global-village-congress-mp-slams-centres-protest-ban-on-foreigners-12497258#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/7j7pqyfeo_protest_625x300_22_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Wed, 23 Dec 2026 00:15:21 +0530"
-            },
-            {
-              "title": "Railways Failed To Use Passenger Data For Ticket Machines: Parliament Panel",
-              "description": "ATVMs were first introduced by Indian Railways in October 2007 in Western Railway (WR) with the main objective of reducing congestion of unreserved class passengers and long queuing at the ticket counters, the Committee",
-              "url": "https://www.ndtv.com/india-news/railways-failed-to-use-passenger-data-for-installation-of-ticket-vending-machines-par-panel-12500699#publisher=newsstand",
-              "source": "feeds.feedburner.com",
-              "image": "https://c.ndtvimg.com/2026-12/enzeqm31r_lok-sabha_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-              "publishedAt": "Wed, 23 Dec 2026 00:14:38 +0530"
             }
           ]
         }
@@ -685,28 +701,28 @@
           "emoji": "📈",
           "articles": [
             {
-              "title": "Sebi to examine fund managers' compliance with mutual fund rules in Sagar Defence IPO",
-              "description": "With 32 mutual fund industry individuals holding personal stakes in the defence company before its IPO, Sebi will examine whether fund managers involved in the investments also influenced their AMCs’ IPO decisions.",
-              "url": "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html",
+              "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch",
+              "description": "Market participants attributed the decline to rising bond yields, concerns over US monetary policy and reduced demand for safe-haven assets. Silver also faced additional pressure from concerns surrounding industrial dema",
+              "url": "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/SEBI_1797954006971_eVk8_1797954007122_xThV_00a98186-a360-40bd-8a79-d9a089ffbb98_mdCw.JPG",
-              "publishedAt": "Tue, 22 Dec 2026 21:57:40 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/goldsilver_1797958377392_FxjE_1797958394367_6NVN_b3152287-3bbc-4da5-877e-11856f2ec4c8_SB5B.jpg",
+              "publishedAt": "Tue, 22 Dec 2026 22:55:15 +0530"
             },
             {
-              "title": "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%",
-              "description": "Major chip stocks fell on December 22 after the US House approved legislation to tighten controls on advanced semiconductor exports to China. Nvidia dropped 5.3%, while AMD, Broadcom, Intel, and others also slid. The Nas",
-              "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
+              "title": "Vedanta Aluminium share buyback: Stock repurchase plan size, per-share price and record date — full details",
+              "description": "Vedanta Aluminium approved a  ₹3,400-crore share buyback of up to 8 crore shares at  ₹425 apiece, a 23.6% premium to the December 22 closing price. The tender offer’s record date is December 29, with December 28 as the l",
+              "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-stock-repurchase-plan-size-per-share-price-and-record-date-full-details-11797955024073.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Chip_stocks_2_1797954562267_wKwT_1797954601940_ud5g_cbefc839-90da-41fb-ba9d-4d8a6d52c01a_JhqL.png",
-              "publishedAt": "Tue, 22 Dec 2026 21:26:15 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Vedanta_Aluminium_Buyback_Explained_1797955139025_e5oi_1797955166867_p6MS_7edc3c52-22f6-45fd-afa2-d0267808bdda_ghGq.png",
+              "publishedAt": "Tue, 22 Dec 2026 21:31:39 +0530"
             },
             {
-              "title": "SEBI resets SME IPO rules:  ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?",
-              "description": "SEBI has revised SME IPO rules to widen retail participation and improve trading flexibility. Changes include lowering the minimum application value from  ₹2 lakh to  ₹1 lakh, allowing one-share trading lots, and increas",
-              "url": "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html",
+              "title": "Religare's 10 stock picks for 2027: M&amp;M, HAL, PNB among stocks with up to 31% upside. Right time to invest?",
+              "description": "Religare Broking has named 10 stocks as its top picks for 2027, assigning each a Buy rating. The recommendations span sectors including autos, defence, banking, energy, healthcare and financial services, with projected u",
+              "url": "https://www.livemint.com/market/stock-market-news/religares-10-stock-picks-for-2027-m-m-hal-pnb-among-stocks-with-up-to-31-upside-right-time-to-invest-11797950041318.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/SME_IPO_1797948678870_PQ2n_1797948679218_MGBc_1f32a585-7488-413c-960c-9283d07c58f4_nxH7.png",
-              "publishedAt": "Tue, 22 Dec 2026 19:42:55 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Stock_picks_1797950890714_dKWa_1797950896043_WOrQ_4f5d4db6-b2bc-402c-8e58-376125262786_XxsF.png",
+              "publishedAt": "Tue, 22 Dec 2026 20:24:14 +0530"
             }
           ]
         },
@@ -715,6 +731,14 @@
           "label": "IPO News",
           "emoji": "🆕",
           "articles": [
+            {
+              "title": "Mega deals to drive global M&amp;A surge into 2027, bankers say",
+              "description": "Global M&amp;A value rose 16% to $5.1 trillion through December 21, according to LSEG data. Bankers expect dealmaking to remain active through 2027, citing earnings, borrowing conditions and regulatory support. Large tra",
+              "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/global-ma-boom-set-to-continue-into-2027-as-mega-deals-drive-51-trillion-surge/articleshow/136962210.cms",
+              "source": "economictimes.indiatimes.com",
+              "image": "https://img.etimg.com/photo/msid-136962210,imgsize-31142.cms",
+              "publishedAt": "Wed, 23 Dec 2026 01:14:42 +0530"
+            },
             {
               "title": "N Chandrasekaran, Noel Tata and Shapoor Mistry meet amid Tata Group tensions",
               "description": "Tata Sons chairman N Chandrasekaran met Tata Trusts chairman Noel Tata and SP Group chairman Shapoor Mistry on Wednesday. The meeting occurred amid disagreements within the group, although its participants did not immedi",
@@ -748,6 +772,14 @@
               "publishedAt": "Tue, 22 Dec 2026 14:10:32 +0530"
             },
             {
+              "title": "Centre Summons Meta Officials Over Content Takedown",
+              "description": "Meta is once again in hot water with the Centre.  Now, MeitY has summoned the tech giant’s executives over takedowns&#8230;",
+              "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/",
+              "source": "inc42.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 12:41:34 +0000"
+            },
+            {
               "title": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
               "description": "Acko&#8217;s dispute with insurance broking startup Coverfox has escalated, with the latter demanding ₹8.24 Cr in alleged unpaid renewal commissions&#8230;",
               "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
@@ -778,14 +810,6 @@
               "source": "inc42.com",
               "image": "",
               "publishedAt": "Tue, 22 Dec 2026 10:54:15 +0000"
-            },
-            {
-              "title": "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices",
-              "description": "India’s cybersecurity watchdog CERT-In has flagged multiple security vulnerabilities across Apple&#8217;s ecosystem, warning users of potential exposure to data theft,&#8230;",
-              "url": "https://inc42.com/buzz/cert-in-flags-high-severity-vulnerabilities-across-apple-devices/",
-              "source": "inc42.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 10:45:42 +0000"
             }
           ]
         },
@@ -866,20 +890,20 @@
           "emoji": "📰",
           "articles": [
             {
-              "title": "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year",
-              "description": "The WGC outlined different scenarios for the gold market in 2027, highlighting the potential impact of interest rates, the US dollar, geopolitical developments and central bank purchases on bullion prices.",
-              "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-rangebound-baseline-or-20-surge-heres-what-wgc-predicts-for-investors-next-year-11797952246826.html",
+              "title": "Sebi to examine fund managers' compliance with mutual fund rules in Sagar Defence IPO",
+              "description": "With 32 mutual fund industry individuals holding personal stakes in the defence company before its IPO, Sebi will examine whether fund managers involved in the investments also influenced their AMCs’ IPO decisions.",
+              "url": "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/gold5_1797952307220_PKgp_1797952389541_uYMj_5e4654c4-3e83-453e-bd7d-48ba8c43a7ce_7YIF.jpg",
-              "publishedAt": "Tue, 22 Dec 2026 21:51:53 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/SEBI_1797954006971_eVk8_1797954007122_xThV_00a98186-a360-40bd-8a79-d9a089ffbb98_mdCw.JPG",
+              "publishedAt": "Tue, 22 Dec 2026 21:57:40 +0530"
             },
             {
-              "title": "Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers",
-              "description": "Air conditioner makers face another price increase in January, 2027. Voltas may benefit from scale, Blue Star from a volume recovery, and LG Electronics from sourcing scale, though competitive pricing could limit cost pa",
-              "url": "https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html",
+              "title": "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%",
+              "description": "Major chip stocks fell on December 22 after the US House approved legislation to tighten controls on advanced semiconductor exports to China. Nvidia dropped 5.3%, while AMD, Broadcom, Intel, and others also slid. The Nas",
+              "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
               "source": "livemint.com",
-              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/ac_pricas_1797952022347_KTkv_1797952031974_jWpM_f9b1de5e-7ee6-4758-9655-dd7a6dfe67a5_qeq5.png",
-              "publishedAt": "Tue, 22 Dec 2026 20:41:00 +0530"
+              "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Chip_stocks_2_1797954562267_wKwT_1797954601940_ud5g_cbefc839-90da-41fb-ba9d-4d8a6d52c01a_JhqL.png",
+              "publishedAt": "Tue, 22 Dec 2026 21:26:15 +0530"
             }
           ]
         }
@@ -896,20 +920,28 @@
           "emoji": "🇺🇸",
           "articles": [
             {
-              "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-              "description": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
-              "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+              "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+              "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+              "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
               "source": "cnbc.com",
               "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 19:14:27 GMT"
+              "publishedAt": "Tue, 22 Dec 2026 20:56:26 GMT"
             },
             {
-              "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-              "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-              "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+              "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+              "description": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+              "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
               "source": "cnbc.com",
               "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 18:44:50 GMT"
+              "publishedAt": "Tue, 22 Dec 2026 20:08:17 GMT"
+            },
+            {
+              "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+              "description": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+              "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 19:53:29 GMT"
             },
             {
               "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
@@ -918,14 +950,6 @@
               "source": "cnbc.com",
               "image": "",
               "publishedAt": "Tue, 22 Dec 2026 18:18:48 GMT"
-            },
-            {
-              "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-              "description": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
-              "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-              "source": "cnbc.com",
-              "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 17:30:01 GMT"
             }
           ]
         },
@@ -935,6 +959,14 @@
           "emoji": "🌏",
           "articles": [
             {
+              "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+              "description": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+              "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+              "source": "cnbc.com",
+              "image": "",
+              "publishedAt": "Tue, 22 Dec 2026 20:53:09 GMT"
+            },
+            {
               "title": "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
               "description": "Wall Street stocks fall as fresh US chip export restrictions revive concerns over the AI trade. Nvidia, AMD and Broadcom lead semiconductor losses, dragging the Nasdaq down 1.4%. Investors also assess weaker consumer con",
               "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
@@ -943,20 +975,12 @@
               "publishedAt": "Tue, 22 Dec 2026 20:06:47 +0530"
             },
             {
-              "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-              "description": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-              "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+              "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+              "description": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+              "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
               "source": "cnbc.com",
               "image": "",
-              "publishedAt": "Tue, 22 Dec 2026 18:40:49 GMT"
-            },
-            {
-              "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
-              "description": "",
-              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
-              "source": "economictimes.indiatimes.com",
-              "image": "https://img.etimg.com/photo/msid-136952917,imgsize-2159450.cms",
-              "publishedAt": "Tue, 22 Dec 2026 18:36:47 +0530"
+              "publishedAt": "Tue, 22 Dec 2026 19:14:27 GMT"
             }
           ]
         },
@@ -1021,8 +1045,24 @@
           "emoji": "₿",
           "articles": [
             {
+              "title": "Gemini expands prediction market business as crypto trading slows",
+              "description": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+              "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png",
+              "publishedAt": "Tue, 22 Dec 2026 20:29:20 +0000"
+            },
+            {
+              "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+              "description": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+              "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "source": "cointelegraph.com",
+              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png",
+              "publishedAt": "Tue, 22 Dec 2026 19:45:13 +0000"
+            },
+            {
               "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-              "description": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equinity acquisition, saddling it with more than $1.8 billion in additional debt.",
+              "description": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
               "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
               "source": "cointelegraph.com",
               "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png",
@@ -1039,7 +1079,7 @@
             {
               "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
               "description": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-              "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
               "source": "cointelegraph.com",
               "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg",
               "publishedAt": "Tue, 22 Dec 2026 17:15:35 +0000"
@@ -1083,22 +1123,6 @@
               "source": "cointelegraph.com",
               "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
               "publishedAt": "Tue, 22 Dec 2026 13:37:09 +0000"
-            },
-            {
-              "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-              "description": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
-              "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "source": "cointelegraph.com",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
-              "publishedAt": "Tue, 22 Dec 2026 13:32:19 +0000"
-            },
-            {
-              "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-              "description": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
-              "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "source": "cointelegraph.com",
-              "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png",
-              "publishedAt": "Tue, 22 Dec 2026 13:00:00 +0000"
             }
           ]
         }
